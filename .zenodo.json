@@ -1,0 +1,27 @@
+{
+  "upload_type": "dataset",
+  "title": "Daylight Saving Time Clock Changes 2026-2030 (all time zones)",
+  "description": "<p>Every clock change (daylight saving time starting or ending) from 2026 to 2030 in every time zone that has one: 1,302 changes in 130 IANA time zones across 70 countries and territories. Each row gives the exact UTC instant, the local time just before and just after, the UTC offset before and after, and whether the clocks go forward or back. A second file groups the zones that change on the same dates, such as the US and Canada, or the UK, Ireland and the EU.</p><p>Source: ToolWix, <a href=\"https://toolwix.com/time-zone-converter/\">Time Zone Converter</a>. Dataset card, method and sources: README.md.</p>",
+  "creators": [
+    {
+      "name": "ToolWix"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "daylight-saving-time",
+    "dst",
+    "clock-change",
+    "time-zones",
+    "iana-tz",
+    "calendar"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://toolwix.com/time-zone-converter/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ]
+}

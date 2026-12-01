@@ -1,0 +1,111 @@
+name: Publish dataset
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  HF_REPO: toolwix/dst-transitions
+  KAGGLE_SLUG: daylight-saving-clock-changes
+  KAGGLE_TITLE: "Daylight Saving Clock Changes 2026-2030"
+
+jobs:
+  huggingface:
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - name: Skip when HF_TOKEN is not set
+        if: env.HF_TOKEN == ''
+        run: echo "::notice::Secret HF_TOKEN is not set, Hugging Face upload skipped."
+      - uses: actions/checkout@v4
+        if: env.HF_TOKEN != ''
+      - uses: actions/setup-python@v5
+        if: env.HF_TOKEN != ''
+        with:
+          python-version: '3.12'
+      - name: Upload to Hugging Face
+        if: env.HF_TOKEN != ''
+        run: |
+          pip install --quiet "huggingface_hub>=0.30"
+          python - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          repo = os.environ["HF_REPO"]
+          api.create_repo(repo, repo_type="dataset", exist_ok=True)
+          api.upload_folder(
+              repo_id=repo,
+              repo_type="dataset",
+              folder_path=".",
+              allow_patterns=["*.csv", "*.json", "README.md", "LICENSE"],
+              ignore_patterns=[".zenodo.json", ".github/*"],
+              delete_patterns=["*.csv", "*.json"],
+              commit_message=f"Sync from GitHub {os.environ['GITHUB_SHA'][:7]}",
+          )
+          print(f"https://huggingface.co/datasets/{repo}")
+          PY
+
+  kaggle:
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - name: Skip when the Kaggle secrets are not set
+        if: env.KAGGLE_USERNAME == '' || env.KAGGLE_KEY == ''
+        run: echo "::notice::Secrets KAGGLE_USERNAME and KAGGLE_KEY are not set, Kaggle upload skipped."
+      - uses: actions/checkout@v4
+        if: env.KAGGLE_USERNAME != '' && env.KAGGLE_KEY != ''
+      - uses: actions/setup-python@v5
+        if: env.KAGGLE_USERNAME != '' && env.KAGGLE_KEY != ''
+        with:
+          python-version: '3.12'
+      - name: Upload to Kaggle
+        if: env.KAGGLE_USERNAME != '' && env.KAGGLE_KEY != ''
+        run: |
+          pip install --quiet kaggle
+          mkdir -p "$RUNNER_TEMP/kaggle"
+          cp *.csv *.json "$RUNNER_TEMP/kaggle/"
+          python - <<'PY'
+          import json, os, re
+          readme = open("README.md", encoding="utf-8").read()
+          body = re.sub(r"\A---\n.*?\n---\n", "", readme, flags=re.S).strip()
+          meta = {
+              "title": os.environ["KAGGLE_TITLE"],
+              "id": f'{os.environ["KAGGLE_USERNAME"]}/{os.environ["KAGGLE_SLUG"]}',
+              "licenses": [{"name": "CC-BY-4.0"}],
+              "description": body,
+          }
+          with open(os.path.join(os.environ["RUNNER_TEMP"], "kaggle", "dataset-metadata.json"), "w", encoding="utf-8") as f:
+              json.dump(meta, f, ensure_ascii=False, indent=2)
+          PY
+          if kaggle datasets status "$KAGGLE_USERNAME/$KAGGLE_SLUG" >/dev/null 2>&1; then
+            kaggle datasets version -p "$RUNNER_TEMP/kaggle" -m "Sync from GitHub ${GITHUB_SHA::7}"
+          else
+            kaggle datasets create -p "$RUNNER_TEMP/kaggle" --public
+          fi
+
+  release:
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Create the GitHub release (Zenodo archives it and assigns a DOI)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME" \
+            --notes "Data update $GITHUB_REF_NAME. The dataset card (README.md) describes the files, the method and the sources."
