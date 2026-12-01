@@ -21,6 +21,8 @@ configs:
 
 # Daylight Saving Time Clock Changes 2026-2030
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24710405.svg)](https://doi.org/10.5281/zenodo.24710405)
+
 Every clock change (daylight saving time starting or ending) from 2026 to 2030 in every time zone that has one: 1,302 changes in 130 IANA time zones across 70 countries and territories. Each row gives the exact UTC instant, the local time just before and just after, the UTC offset before and after, and whether the clocks go forward or back. A second file groups the zones that change on the same dates, such as the US and Canada, or the UK, Ireland and the EU.
 
 The figures come from the same code as the free [Time Zone Converter on ToolWix](https://toolwix.com/time-zone-converter/), which converts any time between cities and applies daylight saving for the date you choose.
@@ -94,6 +96,12 @@ For every zone in `Intl.supportedValuesOf('timeZone')`, the script walks from 30
 > Source: ToolWix, [Time Zone Converter](https://toolwix.com/time-zone-converter/)
 
 The underlying time zone rules are from the IANA tz database, which is in the public domain.
+
+## Citation
+
+Archived on Zenodo with a permanent DOI that always points to the latest version: [10.5281/zenodo.24710405](https://doi.org/10.5281/zenodo.24710405). Each release also has its own version DOI, listed on the Zenodo page.
+
+> ToolWix (2026). *Daylight Saving Time Clock Changes 2026-2030 (all time zones)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24710405
 
 ## Updates
 
