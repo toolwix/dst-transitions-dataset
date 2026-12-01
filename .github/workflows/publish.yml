@@ -28,9 +28,9 @@ jobs:
       - name: Skip when HF_TOKEN is not set
         if: env.HF_TOKEN == ''
         run: echo "::notice::Secret HF_TOKEN is not set, Hugging Face upload skipped."
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         if: env.HF_TOKEN != ''
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         if: env.HF_TOKEN != ''
         with:
           python-version: '3.12'
@@ -66,16 +66,17 @@ jobs:
       - name: Skip when the Kaggle secrets are not set
         if: env.KAGGLE_API_TOKEN == ''
         run: echo "::notice::Secret KAGGLE_API_TOKEN is not set, Kaggle upload skipped."
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         if: env.KAGGLE_API_TOKEN != ''
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         if: env.KAGGLE_API_TOKEN != ''
         with:
           python-version: '3.12'
       - name: Upload to Kaggle
         if: env.KAGGLE_API_TOKEN != ''
         run: |
-          pip install --quiet "kaggle>=1.8"
+          # The kaggle package imports six without declaring it.
+          pip install --quiet "kaggle>=1.8" six
           mkdir -p "$RUNNER_TEMP/kaggle"
           cp *.csv *.json "$RUNNER_TEMP/kaggle/"
           python - <<'PY'
@@ -91,10 +92,20 @@ jobs:
           with open(os.path.join(os.environ["RUNNER_TEMP"], "kaggle", "dataset-metadata.json"), "w", encoding="utf-8") as f:
               json.dump(meta, f, ensure_ascii=False, indent=2)
           PY
-          if kaggle datasets status "$KAGGLE_OWNER/$KAGGLE_SLUG" >/dev/null 2>&1; then
-            kaggle datasets version -p "$RUNNER_TEMP/kaggle" -m "Sync from GitHub ${GITHUB_SHA::7}"
+          # The CLI can exit 0 after an error, so its output is checked too. Errors become annotations, which are
+          # visible on the public run page (the raw log needs admin rights).
+          set +e
+          status=$(kaggle datasets status "$KAGGLE_OWNER/$KAGGLE_SLUG" 2>&1)
+          echo "status: $status"
+          if echo "$status" | grep -qiE '^(ready|pending)'; then
+            out=$(kaggle datasets version -p "$RUNNER_TEMP/kaggle" -m "Sync from GitHub ${GITHUB_SHA::7}" 2>&1); code=$?
           else
-            kaggle datasets create -p "$RUNNER_TEMP/kaggle" --public
+            out=$(kaggle datasets create -p "$RUNNER_TEMP/kaggle" --public 2>&1); code=$?
+          fi
+          echo "$out"
+          if [ "$code" -ne 0 ] || echo "$out" | grep -qiE 'error|forbidden|denied|invalid|traceback'; then
+            echo "::error title=Kaggle upload failed::$(echo "$out" | tail -n 8 | tr '\n' ' ' | cut -c1-900)"
+            exit 1
           fi
 
   release:
