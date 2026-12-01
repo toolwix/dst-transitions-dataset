@@ -60,22 +60,22 @@ jobs:
     if: github.ref_type == 'branch'
     runs-on: ubuntu-latest
     env:
-      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
-      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_OWNER: toolwix
     steps:
       - name: Skip when the Kaggle secrets are not set
-        if: env.KAGGLE_USERNAME == '' || env.KAGGLE_KEY == ''
-        run: echo "::notice::Secrets KAGGLE_USERNAME and KAGGLE_KEY are not set, Kaggle upload skipped."
+        if: env.KAGGLE_API_TOKEN == ''
+        run: echo "::notice::Secret KAGGLE_API_TOKEN is not set, Kaggle upload skipped."
       - uses: actions/checkout@v4
-        if: env.KAGGLE_USERNAME != '' && env.KAGGLE_KEY != ''
+        if: env.KAGGLE_API_TOKEN != ''
       - uses: actions/setup-python@v5
-        if: env.KAGGLE_USERNAME != '' && env.KAGGLE_KEY != ''
+        if: env.KAGGLE_API_TOKEN != ''
         with:
           python-version: '3.12'
       - name: Upload to Kaggle
-        if: env.KAGGLE_USERNAME != '' && env.KAGGLE_KEY != ''
+        if: env.KAGGLE_API_TOKEN != ''
         run: |
-          pip install --quiet kaggle
+          pip install --quiet "kaggle>=1.8"
           mkdir -p "$RUNNER_TEMP/kaggle"
           cp *.csv *.json "$RUNNER_TEMP/kaggle/"
           python - <<'PY'
@@ -84,14 +84,14 @@ jobs:
           body = re.sub(r"\A---\n.*?\n---\n", "", readme, flags=re.S).strip()
           meta = {
               "title": os.environ["KAGGLE_TITLE"],
-              "id": f'{os.environ["KAGGLE_USERNAME"]}/{os.environ["KAGGLE_SLUG"]}',
+              "id": f'{os.environ["KAGGLE_OWNER"]}/{os.environ["KAGGLE_SLUG"]}',
               "licenses": [{"name": "CC-BY-4.0"}],
               "description": body,
           }
           with open(os.path.join(os.environ["RUNNER_TEMP"], "kaggle", "dataset-metadata.json"), "w", encoding="utf-8") as f:
               json.dump(meta, f, ensure_ascii=False, indent=2)
           PY
-          if kaggle datasets status "$KAGGLE_USERNAME/$KAGGLE_SLUG" >/dev/null 2>&1; then
+          if kaggle datasets status "$KAGGLE_OWNER/$KAGGLE_SLUG" >/dev/null 2>&1; then
             kaggle datasets version -p "$RUNNER_TEMP/kaggle" -m "Sync from GitHub ${GITHUB_SHA::7}"
           else
             kaggle datasets create -p "$RUNNER_TEMP/kaggle" --public
