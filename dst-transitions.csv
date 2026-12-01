@@ -1,0 +1,1303 @@
+zone,intl_id,country_code,country,year,transition_utc,local_time_before,local_time_after,utc_offset_before,utc_offset_after,direction,rule_group
+Africa/Cairo,,EG,Egypt,2026,2026-04-23T22:00Z,2026-04-24 00:00,2026-04-24 01:00,+02:00,+03:00,forward,egypt
+Africa/Cairo,,EG,Egypt,2026,2026-10-29T21:00Z,2026-10-30 00:00,2026-10-29 23:00,+03:00,+02:00,back,egypt
+Africa/Cairo,,EG,Egypt,2027,2027-04-29T22:00Z,2027-04-30 00:00,2027-04-30 01:00,+02:00,+03:00,forward,egypt
+Africa/Cairo,,EG,Egypt,2027,2027-10-28T21:00Z,2027-10-29 00:00,2027-10-28 23:00,+03:00,+02:00,back,egypt
+Africa/Cairo,,EG,Egypt,2028,2028-04-27T22:00Z,2028-04-28 00:00,2028-04-28 01:00,+02:00,+03:00,forward,egypt
+Africa/Cairo,,EG,Egypt,2028,2028-10-26T21:00Z,2028-10-27 00:00,2028-10-26 23:00,+03:00,+02:00,back,egypt
+Africa/Cairo,,EG,Egypt,2029,2029-04-26T22:00Z,2029-04-27 00:00,2029-04-27 01:00,+02:00,+03:00,forward,egypt
+Africa/Cairo,,EG,Egypt,2029,2029-10-25T21:00Z,2029-10-26 00:00,2029-10-25 23:00,+03:00,+02:00,back,egypt
+Africa/Cairo,,EG,Egypt,2030,2030-04-25T22:00Z,2030-04-26 00:00,2030-04-26 01:00,+02:00,+03:00,forward,egypt
+Africa/Cairo,,EG,Egypt,2030,2030-10-31T21:00Z,2030-11-01 00:00,2030-10-31 23:00,+03:00,+02:00,back,egypt
+Africa/Casablanca,,MA,Morocco,2026,2026-02-15T02:00Z,2026-02-15 03:00,2026-02-15 02:00,+01:00,+00:00,back,morocco
+Africa/Casablanca,,MA,Morocco,2026,2026-03-22T02:00Z,2026-03-22 02:00,2026-03-22 03:00,+00:00,+01:00,forward,morocco
+Africa/Casablanca,,MA,Morocco,2027,2027-02-07T02:00Z,2027-02-07 03:00,2027-02-07 02:00,+01:00,+00:00,back,morocco
+Africa/Casablanca,,MA,Morocco,2027,2027-03-14T02:00Z,2027-03-14 02:00,2027-03-14 03:00,+00:00,+01:00,forward,morocco
+Africa/Casablanca,,MA,Morocco,2028,2028-01-23T02:00Z,2028-01-23 03:00,2028-01-23 02:00,+01:00,+00:00,back,morocco
+Africa/Casablanca,,MA,Morocco,2028,2028-03-05T02:00Z,2028-03-05 02:00,2028-03-05 03:00,+00:00,+01:00,forward,morocco
+Africa/Casablanca,,MA,Morocco,2029,2029-01-14T02:00Z,2029-01-14 03:00,2029-01-14 02:00,+01:00,+00:00,back,morocco
+Africa/Casablanca,,MA,Morocco,2029,2029-02-18T02:00Z,2029-02-18 02:00,2029-02-18 03:00,+00:00,+01:00,forward,morocco
+Africa/Casablanca,,MA,Morocco,2029,2029-12-30T02:00Z,2029-12-30 03:00,2029-12-30 02:00,+01:00,+00:00,back,morocco
+Africa/Casablanca,,MA,Morocco,2030,2030-02-10T02:00Z,2030-02-10 02:00,2030-02-10 03:00,+00:00,+01:00,forward,morocco
+Africa/Casablanca,,MA,Morocco,2030,2030-12-22T02:00Z,2030-12-22 03:00,2030-12-22 02:00,+01:00,+00:00,back,morocco
+Africa/Ceuta,,ES,Spain,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Africa/Ceuta,,ES,Spain,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Africa/Ceuta,,ES,Spain,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Africa/Ceuta,,ES,Spain,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Africa/Ceuta,,ES,Spain,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Africa/Ceuta,,ES,Spain,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Africa/Ceuta,,ES,Spain,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Africa/Ceuta,,ES,Spain,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Africa/Ceuta,,ES,Spain,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Africa/Ceuta,,ES,Spain,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Africa/El_Aaiun,,EH,Western Sahara,2026,2026-02-15T02:00Z,2026-02-15 03:00,2026-02-15 02:00,+01:00,+00:00,back,morocco
+Africa/El_Aaiun,,EH,Western Sahara,2026,2026-03-22T02:00Z,2026-03-22 02:00,2026-03-22 03:00,+00:00,+01:00,forward,morocco
+Africa/El_Aaiun,,EH,Western Sahara,2027,2027-02-07T02:00Z,2027-02-07 03:00,2027-02-07 02:00,+01:00,+00:00,back,morocco
+Africa/El_Aaiun,,EH,Western Sahara,2027,2027-03-14T02:00Z,2027-03-14 02:00,2027-03-14 03:00,+00:00,+01:00,forward,morocco
+Africa/El_Aaiun,,EH,Western Sahara,2028,2028-01-23T02:00Z,2028-01-23 03:00,2028-01-23 02:00,+01:00,+00:00,back,morocco
+Africa/El_Aaiun,,EH,Western Sahara,2028,2028-03-05T02:00Z,2028-03-05 02:00,2028-03-05 03:00,+00:00,+01:00,forward,morocco
+Africa/El_Aaiun,,EH,Western Sahara,2029,2029-01-14T02:00Z,2029-01-14 03:00,2029-01-14 02:00,+01:00,+00:00,back,morocco
+Africa/El_Aaiun,,EH,Western Sahara,2029,2029-02-18T02:00Z,2029-02-18 02:00,2029-02-18 03:00,+00:00,+01:00,forward,morocco
+Africa/El_Aaiun,,EH,Western Sahara,2029,2029-12-30T02:00Z,2029-12-30 03:00,2029-12-30 02:00,+01:00,+00:00,back,morocco
+Africa/El_Aaiun,,EH,Western Sahara,2030,2030-02-10T02:00Z,2030-02-10 02:00,2030-02-10 03:00,+00:00,+01:00,forward,morocco
+Africa/El_Aaiun,,EH,Western Sahara,2030,2030-12-22T02:00Z,2030-12-22 03:00,2030-12-22 02:00,+01:00,+00:00,back,morocco
+America/Adak,,US,United States,2026,2026-03-08T12:00Z,2026-03-08 02:00,2026-03-08 03:00,-10:00,-09:00,forward,us-canada
+America/Adak,,US,United States,2026,2026-11-01T11:00Z,2026-11-01 02:00,2026-11-01 01:00,-09:00,-10:00,back,us-canada
+America/Adak,,US,United States,2027,2027-03-14T12:00Z,2027-03-14 02:00,2027-03-14 03:00,-10:00,-09:00,forward,us-canada
+America/Adak,,US,United States,2027,2027-11-07T11:00Z,2027-11-07 02:00,2027-11-07 01:00,-09:00,-10:00,back,us-canada
+America/Adak,,US,United States,2028,2028-03-12T12:00Z,2028-03-12 02:00,2028-03-12 03:00,-10:00,-09:00,forward,us-canada
+America/Adak,,US,United States,2028,2028-11-05T11:00Z,2028-11-05 02:00,2028-11-05 01:00,-09:00,-10:00,back,us-canada
+America/Adak,,US,United States,2029,2029-03-11T12:00Z,2029-03-11 02:00,2029-03-11 03:00,-10:00,-09:00,forward,us-canada
+America/Adak,,US,United States,2029,2029-11-04T11:00Z,2029-11-04 02:00,2029-11-04 01:00,-09:00,-10:00,back,us-canada
+America/Adak,,US,United States,2030,2030-03-10T12:00Z,2030-03-10 02:00,2030-03-10 03:00,-10:00,-09:00,forward,us-canada
+America/Adak,,US,United States,2030,2030-11-03T11:00Z,2030-11-03 02:00,2030-11-03 01:00,-09:00,-10:00,back,us-canada
+America/Anchorage,,US,United States,2026,2026-03-08T11:00Z,2026-03-08 02:00,2026-03-08 03:00,-09:00,-08:00,forward,us-canada
+America/Anchorage,,US,United States,2026,2026-11-01T10:00Z,2026-11-01 02:00,2026-11-01 01:00,-08:00,-09:00,back,us-canada
+America/Anchorage,,US,United States,2027,2027-03-14T11:00Z,2027-03-14 02:00,2027-03-14 03:00,-09:00,-08:00,forward,us-canada
+America/Anchorage,,US,United States,2027,2027-11-07T10:00Z,2027-11-07 02:00,2027-11-07 01:00,-08:00,-09:00,back,us-canada
+America/Anchorage,,US,United States,2028,2028-03-12T11:00Z,2028-03-12 02:00,2028-03-12 03:00,-09:00,-08:00,forward,us-canada
+America/Anchorage,,US,United States,2028,2028-11-05T10:00Z,2028-11-05 02:00,2028-11-05 01:00,-08:00,-09:00,back,us-canada
+America/Anchorage,,US,United States,2029,2029-03-11T11:00Z,2029-03-11 02:00,2029-03-11 03:00,-09:00,-08:00,forward,us-canada
+America/Anchorage,,US,United States,2029,2029-11-04T10:00Z,2029-11-04 02:00,2029-11-04 01:00,-08:00,-09:00,back,us-canada
+America/Anchorage,,US,United States,2030,2030-03-10T11:00Z,2030-03-10 02:00,2030-03-10 03:00,-09:00,-08:00,forward,us-canada
+America/Anchorage,,US,United States,2030,2030-11-03T10:00Z,2030-11-03 02:00,2030-11-03 01:00,-08:00,-09:00,back,us-canada
+America/Boise,,US,United States,2026,2026-03-08T09:00Z,2026-03-08 02:00,2026-03-08 03:00,-07:00,-06:00,forward,us-canada
+America/Boise,,US,United States,2026,2026-11-01T08:00Z,2026-11-01 02:00,2026-11-01 01:00,-06:00,-07:00,back,us-canada
+America/Boise,,US,United States,2027,2027-03-14T09:00Z,2027-03-14 02:00,2027-03-14 03:00,-07:00,-06:00,forward,us-canada
+America/Boise,,US,United States,2027,2027-11-07T08:00Z,2027-11-07 02:00,2027-11-07 01:00,-06:00,-07:00,back,us-canada
+America/Boise,,US,United States,2028,2028-03-12T09:00Z,2028-03-12 02:00,2028-03-12 03:00,-07:00,-06:00,forward,us-canada
+America/Boise,,US,United States,2028,2028-11-05T08:00Z,2028-11-05 02:00,2028-11-05 01:00,-06:00,-07:00,back,us-canada
+America/Boise,,US,United States,2029,2029-03-11T09:00Z,2029-03-11 02:00,2029-03-11 03:00,-07:00,-06:00,forward,us-canada
+America/Boise,,US,United States,2029,2029-11-04T08:00Z,2029-11-04 02:00,2029-11-04 01:00,-06:00,-07:00,back,us-canada
+America/Boise,,US,United States,2030,2030-03-10T09:00Z,2030-03-10 02:00,2030-03-10 03:00,-07:00,-06:00,forward,us-canada
+America/Boise,,US,United States,2030,2030-11-03T08:00Z,2030-11-03 02:00,2030-11-03 01:00,-06:00,-07:00,back,us-canada
+America/Cambridge_Bay,,CA,Canada,2026,2026-03-08T09:00Z,2026-03-08 02:00,2026-03-08 03:00,-07:00,-06:00,forward,us-canada
+America/Cambridge_Bay,,CA,Canada,2026,2026-11-01T08:00Z,2026-11-01 02:00,2026-11-01 01:00,-06:00,-07:00,back,us-canada
+America/Cambridge_Bay,,CA,Canada,2027,2027-03-14T09:00Z,2027-03-14 02:00,2027-03-14 03:00,-07:00,-06:00,forward,us-canada
+America/Cambridge_Bay,,CA,Canada,2027,2027-11-07T08:00Z,2027-11-07 02:00,2027-11-07 01:00,-06:00,-07:00,back,us-canada
+America/Cambridge_Bay,,CA,Canada,2028,2028-03-12T09:00Z,2028-03-12 02:00,2028-03-12 03:00,-07:00,-06:00,forward,us-canada
+America/Cambridge_Bay,,CA,Canada,2028,2028-11-05T08:00Z,2028-11-05 02:00,2028-11-05 01:00,-06:00,-07:00,back,us-canada
+America/Cambridge_Bay,,CA,Canada,2029,2029-03-11T09:00Z,2029-03-11 02:00,2029-03-11 03:00,-07:00,-06:00,forward,us-canada
+America/Cambridge_Bay,,CA,Canada,2029,2029-11-04T08:00Z,2029-11-04 02:00,2029-11-04 01:00,-06:00,-07:00,back,us-canada
+America/Cambridge_Bay,,CA,Canada,2030,2030-03-10T09:00Z,2030-03-10 02:00,2030-03-10 03:00,-07:00,-06:00,forward,us-canada
+America/Cambridge_Bay,,CA,Canada,2030,2030-11-03T08:00Z,2030-11-03 02:00,2030-11-03 01:00,-06:00,-07:00,back,us-canada
+America/Chicago,,US,United States,2026,2026-03-08T08:00Z,2026-03-08 02:00,2026-03-08 03:00,-06:00,-05:00,forward,us-canada
+America/Chicago,,US,United States,2026,2026-11-01T07:00Z,2026-11-01 02:00,2026-11-01 01:00,-05:00,-06:00,back,us-canada
+America/Chicago,,US,United States,2027,2027-03-14T08:00Z,2027-03-14 02:00,2027-03-14 03:00,-06:00,-05:00,forward,us-canada
+America/Chicago,,US,United States,2027,2027-11-07T07:00Z,2027-11-07 02:00,2027-11-07 01:00,-05:00,-06:00,back,us-canada
+America/Chicago,,US,United States,2028,2028-03-12T08:00Z,2028-03-12 02:00,2028-03-12 03:00,-06:00,-05:00,forward,us-canada
+America/Chicago,,US,United States,2028,2028-11-05T07:00Z,2028-11-05 02:00,2028-11-05 01:00,-05:00,-06:00,back,us-canada
+America/Chicago,,US,United States,2029,2029-03-11T08:00Z,2029-03-11 02:00,2029-03-11 03:00,-06:00,-05:00,forward,us-canada
+America/Chicago,,US,United States,2029,2029-11-04T07:00Z,2029-11-04 02:00,2029-11-04 01:00,-05:00,-06:00,back,us-canada
+America/Chicago,,US,United States,2030,2030-03-10T08:00Z,2030-03-10 02:00,2030-03-10 03:00,-06:00,-05:00,forward,us-canada
+America/Chicago,,US,United States,2030,2030-11-03T07:00Z,2030-11-03 02:00,2030-11-03 01:00,-05:00,-06:00,back,us-canada
+America/Ciudad_Juarez,,MX,Mexico,2026,2026-03-08T09:00Z,2026-03-08 02:00,2026-03-08 03:00,-07:00,-06:00,forward,us-canada
+America/Ciudad_Juarez,,MX,Mexico,2026,2026-11-01T08:00Z,2026-11-01 02:00,2026-11-01 01:00,-06:00,-07:00,back,us-canada
+America/Ciudad_Juarez,,MX,Mexico,2027,2027-03-14T09:00Z,2027-03-14 02:00,2027-03-14 03:00,-07:00,-06:00,forward,us-canada
+America/Ciudad_Juarez,,MX,Mexico,2027,2027-11-07T08:00Z,2027-11-07 02:00,2027-11-07 01:00,-06:00,-07:00,back,us-canada
+America/Ciudad_Juarez,,MX,Mexico,2028,2028-03-12T09:00Z,2028-03-12 02:00,2028-03-12 03:00,-07:00,-06:00,forward,us-canada
+America/Ciudad_Juarez,,MX,Mexico,2028,2028-11-05T08:00Z,2028-11-05 02:00,2028-11-05 01:00,-06:00,-07:00,back,us-canada
+America/Ciudad_Juarez,,MX,Mexico,2029,2029-03-11T09:00Z,2029-03-11 02:00,2029-03-11 03:00,-07:00,-06:00,forward,us-canada
+America/Ciudad_Juarez,,MX,Mexico,2029,2029-11-04T08:00Z,2029-11-04 02:00,2029-11-04 01:00,-06:00,-07:00,back,us-canada
+America/Ciudad_Juarez,,MX,Mexico,2030,2030-03-10T09:00Z,2030-03-10 02:00,2030-03-10 03:00,-07:00,-06:00,forward,us-canada
+America/Ciudad_Juarez,,MX,Mexico,2030,2030-11-03T08:00Z,2030-11-03 02:00,2030-11-03 01:00,-06:00,-07:00,back,us-canada
+America/Denver,,US,United States,2026,2026-03-08T09:00Z,2026-03-08 02:00,2026-03-08 03:00,-07:00,-06:00,forward,us-canada
+America/Denver,,US,United States,2026,2026-11-01T08:00Z,2026-11-01 02:00,2026-11-01 01:00,-06:00,-07:00,back,us-canada
+America/Denver,,US,United States,2027,2027-03-14T09:00Z,2027-03-14 02:00,2027-03-14 03:00,-07:00,-06:00,forward,us-canada
+America/Denver,,US,United States,2027,2027-11-07T08:00Z,2027-11-07 02:00,2027-11-07 01:00,-06:00,-07:00,back,us-canada
+America/Denver,,US,United States,2028,2028-03-12T09:00Z,2028-03-12 02:00,2028-03-12 03:00,-07:00,-06:00,forward,us-canada
+America/Denver,,US,United States,2028,2028-11-05T08:00Z,2028-11-05 02:00,2028-11-05 01:00,-06:00,-07:00,back,us-canada
+America/Denver,,US,United States,2029,2029-03-11T09:00Z,2029-03-11 02:00,2029-03-11 03:00,-07:00,-06:00,forward,us-canada
+America/Denver,,US,United States,2029,2029-11-04T08:00Z,2029-11-04 02:00,2029-11-04 01:00,-06:00,-07:00,back,us-canada
+America/Denver,,US,United States,2030,2030-03-10T09:00Z,2030-03-10 02:00,2030-03-10 03:00,-07:00,-06:00,forward,us-canada
+America/Denver,,US,United States,2030,2030-11-03T08:00Z,2030-11-03 02:00,2030-11-03 01:00,-06:00,-07:00,back,us-canada
+America/Detroit,,US,United States,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Detroit,,US,United States,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Detroit,,US,United States,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Detroit,,US,United States,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Detroit,,US,United States,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Detroit,,US,United States,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Detroit,,US,United States,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Detroit,,US,United States,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Detroit,,US,United States,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Detroit,,US,United States,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Edmonton,,CA,Canada,2026,2026-03-08T09:00Z,2026-03-08 02:00,2026-03-08 03:00,-07:00,-06:00,forward,us-canada
+America/Edmonton,,CA,Canada,2026,2026-11-01T08:00Z,2026-11-01 02:00,2026-11-01 01:00,-06:00,-07:00,back,us-canada
+America/Edmonton,,CA,Canada,2027,2027-03-14T09:00Z,2027-03-14 02:00,2027-03-14 03:00,-07:00,-06:00,forward,us-canada
+America/Edmonton,,CA,Canada,2027,2027-11-07T08:00Z,2027-11-07 02:00,2027-11-07 01:00,-06:00,-07:00,back,us-canada
+America/Edmonton,,CA,Canada,2028,2028-03-12T09:00Z,2028-03-12 02:00,2028-03-12 03:00,-07:00,-06:00,forward,us-canada
+America/Edmonton,,CA,Canada,2028,2028-11-05T08:00Z,2028-11-05 02:00,2028-11-05 01:00,-06:00,-07:00,back,us-canada
+America/Edmonton,,CA,Canada,2029,2029-03-11T09:00Z,2029-03-11 02:00,2029-03-11 03:00,-07:00,-06:00,forward,us-canada
+America/Edmonton,,CA,Canada,2029,2029-11-04T08:00Z,2029-11-04 02:00,2029-11-04 01:00,-06:00,-07:00,back,us-canada
+America/Edmonton,,CA,Canada,2030,2030-03-10T09:00Z,2030-03-10 02:00,2030-03-10 03:00,-07:00,-06:00,forward,us-canada
+America/Edmonton,,CA,Canada,2030,2030-11-03T08:00Z,2030-11-03 02:00,2030-11-03 01:00,-06:00,-07:00,back,us-canada
+America/Glace_Bay,,CA,Canada,2026,2026-03-08T06:00Z,2026-03-08 02:00,2026-03-08 03:00,-04:00,-03:00,forward,us-canada
+America/Glace_Bay,,CA,Canada,2026,2026-11-01T05:00Z,2026-11-01 02:00,2026-11-01 01:00,-03:00,-04:00,back,us-canada
+America/Glace_Bay,,CA,Canada,2027,2027-03-14T06:00Z,2027-03-14 02:00,2027-03-14 03:00,-04:00,-03:00,forward,us-canada
+America/Glace_Bay,,CA,Canada,2027,2027-11-07T05:00Z,2027-11-07 02:00,2027-11-07 01:00,-03:00,-04:00,back,us-canada
+America/Glace_Bay,,CA,Canada,2028,2028-03-12T06:00Z,2028-03-12 02:00,2028-03-12 03:00,-04:00,-03:00,forward,us-canada
+America/Glace_Bay,,CA,Canada,2028,2028-11-05T05:00Z,2028-11-05 02:00,2028-11-05 01:00,-03:00,-04:00,back,us-canada
+America/Glace_Bay,,CA,Canada,2029,2029-03-11T06:00Z,2029-03-11 02:00,2029-03-11 03:00,-04:00,-03:00,forward,us-canada
+America/Glace_Bay,,CA,Canada,2029,2029-11-04T05:00Z,2029-11-04 02:00,2029-11-04 01:00,-03:00,-04:00,back,us-canada
+America/Glace_Bay,,CA,Canada,2030,2030-03-10T06:00Z,2030-03-10 02:00,2030-03-10 03:00,-04:00,-03:00,forward,us-canada
+America/Glace_Bay,,CA,Canada,2030,2030-11-03T05:00Z,2030-11-03 02:00,2030-11-03 01:00,-03:00,-04:00,back,us-canada
+America/Goose_Bay,,CA,Canada,2026,2026-03-08T06:00Z,2026-03-08 02:00,2026-03-08 03:00,-04:00,-03:00,forward,us-canada
+America/Goose_Bay,,CA,Canada,2026,2026-11-01T05:00Z,2026-11-01 02:00,2026-11-01 01:00,-03:00,-04:00,back,us-canada
+America/Goose_Bay,,CA,Canada,2027,2027-03-14T06:00Z,2027-03-14 02:00,2027-03-14 03:00,-04:00,-03:00,forward,us-canada
+America/Goose_Bay,,CA,Canada,2027,2027-11-07T05:00Z,2027-11-07 02:00,2027-11-07 01:00,-03:00,-04:00,back,us-canada
+America/Goose_Bay,,CA,Canada,2028,2028-03-12T06:00Z,2028-03-12 02:00,2028-03-12 03:00,-04:00,-03:00,forward,us-canada
+America/Goose_Bay,,CA,Canada,2028,2028-11-05T05:00Z,2028-11-05 02:00,2028-11-05 01:00,-03:00,-04:00,back,us-canada
+America/Goose_Bay,,CA,Canada,2029,2029-03-11T06:00Z,2029-03-11 02:00,2029-03-11 03:00,-04:00,-03:00,forward,us-canada
+America/Goose_Bay,,CA,Canada,2029,2029-11-04T05:00Z,2029-11-04 02:00,2029-11-04 01:00,-03:00,-04:00,back,us-canada
+America/Goose_Bay,,CA,Canada,2030,2030-03-10T06:00Z,2030-03-10 02:00,2030-03-10 03:00,-04:00,-03:00,forward,us-canada
+America/Goose_Bay,,CA,Canada,2030,2030-11-03T05:00Z,2030-11-03 02:00,2030-11-03 01:00,-03:00,-04:00,back,us-canada
+America/Grand_Turk,,TC,Turks & Caicos Islands,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Grand_Turk,,TC,Turks & Caicos Islands,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Grand_Turk,,TC,Turks & Caicos Islands,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Grand_Turk,,TC,Turks & Caicos Islands,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Grand_Turk,,TC,Turks & Caicos Islands,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Grand_Turk,,TC,Turks & Caicos Islands,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Grand_Turk,,TC,Turks & Caicos Islands,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Grand_Turk,,TC,Turks & Caicos Islands,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Grand_Turk,,TC,Turks & Caicos Islands,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Grand_Turk,,TC,Turks & Caicos Islands,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Halifax,,CA,Canada,2026,2026-03-08T06:00Z,2026-03-08 02:00,2026-03-08 03:00,-04:00,-03:00,forward,us-canada
+America/Halifax,,CA,Canada,2026,2026-11-01T05:00Z,2026-11-01 02:00,2026-11-01 01:00,-03:00,-04:00,back,us-canada
+America/Halifax,,CA,Canada,2027,2027-03-14T06:00Z,2027-03-14 02:00,2027-03-14 03:00,-04:00,-03:00,forward,us-canada
+America/Halifax,,CA,Canada,2027,2027-11-07T05:00Z,2027-11-07 02:00,2027-11-07 01:00,-03:00,-04:00,back,us-canada
+America/Halifax,,CA,Canada,2028,2028-03-12T06:00Z,2028-03-12 02:00,2028-03-12 03:00,-04:00,-03:00,forward,us-canada
+America/Halifax,,CA,Canada,2028,2028-11-05T05:00Z,2028-11-05 02:00,2028-11-05 01:00,-03:00,-04:00,back,us-canada
+America/Halifax,,CA,Canada,2029,2029-03-11T06:00Z,2029-03-11 02:00,2029-03-11 03:00,-04:00,-03:00,forward,us-canada
+America/Halifax,,CA,Canada,2029,2029-11-04T05:00Z,2029-11-04 02:00,2029-11-04 01:00,-03:00,-04:00,back,us-canada
+America/Halifax,,CA,Canada,2030,2030-03-10T06:00Z,2030-03-10 02:00,2030-03-10 03:00,-04:00,-03:00,forward,us-canada
+America/Halifax,,CA,Canada,2030,2030-11-03T05:00Z,2030-11-03 02:00,2030-11-03 01:00,-03:00,-04:00,back,us-canada
+America/Havana,,CU,Cuba,2026,2026-03-08T05:00Z,2026-03-08 00:00,2026-03-08 01:00,-05:00,-04:00,forward,cuba
+America/Havana,,CU,Cuba,2026,2026-11-01T05:00Z,2026-11-01 01:00,2026-11-01 00:00,-04:00,-05:00,back,cuba
+America/Havana,,CU,Cuba,2027,2027-03-14T05:00Z,2027-03-14 00:00,2027-03-14 01:00,-05:00,-04:00,forward,cuba
+America/Havana,,CU,Cuba,2027,2027-11-07T05:00Z,2027-11-07 01:00,2027-11-07 00:00,-04:00,-05:00,back,cuba
+America/Havana,,CU,Cuba,2028,2028-03-12T05:00Z,2028-03-12 00:00,2028-03-12 01:00,-05:00,-04:00,forward,cuba
+America/Havana,,CU,Cuba,2028,2028-11-05T05:00Z,2028-11-05 01:00,2028-11-05 00:00,-04:00,-05:00,back,cuba
+America/Havana,,CU,Cuba,2029,2029-03-11T05:00Z,2029-03-11 00:00,2029-03-11 01:00,-05:00,-04:00,forward,cuba
+America/Havana,,CU,Cuba,2029,2029-11-04T05:00Z,2029-11-04 01:00,2029-11-04 00:00,-04:00,-05:00,back,cuba
+America/Havana,,CU,Cuba,2030,2030-03-10T05:00Z,2030-03-10 00:00,2030-03-10 01:00,-05:00,-04:00,forward,cuba
+America/Havana,,CU,Cuba,2030,2030-11-03T05:00Z,2030-11-03 01:00,2030-11-03 00:00,-04:00,-05:00,back,cuba
+America/Indiana/Indianapolis,America/Indianapolis,US,United States,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Indianapolis,America/Indianapolis,US,United States,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Indianapolis,America/Indianapolis,US,United States,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Indianapolis,America/Indianapolis,US,United States,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Indianapolis,America/Indianapolis,US,United States,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Indianapolis,America/Indianapolis,US,United States,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Indianapolis,America/Indianapolis,US,United States,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Indianapolis,America/Indianapolis,US,United States,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Indianapolis,America/Indianapolis,US,United States,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Indianapolis,America/Indianapolis,US,United States,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Knox,,US,United States,2026,2026-03-08T08:00Z,2026-03-08 02:00,2026-03-08 03:00,-06:00,-05:00,forward,us-canada
+America/Indiana/Knox,,US,United States,2026,2026-11-01T07:00Z,2026-11-01 02:00,2026-11-01 01:00,-05:00,-06:00,back,us-canada
+America/Indiana/Knox,,US,United States,2027,2027-03-14T08:00Z,2027-03-14 02:00,2027-03-14 03:00,-06:00,-05:00,forward,us-canada
+America/Indiana/Knox,,US,United States,2027,2027-11-07T07:00Z,2027-11-07 02:00,2027-11-07 01:00,-05:00,-06:00,back,us-canada
+America/Indiana/Knox,,US,United States,2028,2028-03-12T08:00Z,2028-03-12 02:00,2028-03-12 03:00,-06:00,-05:00,forward,us-canada
+America/Indiana/Knox,,US,United States,2028,2028-11-05T07:00Z,2028-11-05 02:00,2028-11-05 01:00,-05:00,-06:00,back,us-canada
+America/Indiana/Knox,,US,United States,2029,2029-03-11T08:00Z,2029-03-11 02:00,2029-03-11 03:00,-06:00,-05:00,forward,us-canada
+America/Indiana/Knox,,US,United States,2029,2029-11-04T07:00Z,2029-11-04 02:00,2029-11-04 01:00,-05:00,-06:00,back,us-canada
+America/Indiana/Knox,,US,United States,2030,2030-03-10T08:00Z,2030-03-10 02:00,2030-03-10 03:00,-06:00,-05:00,forward,us-canada
+America/Indiana/Knox,,US,United States,2030,2030-11-03T07:00Z,2030-11-03 02:00,2030-11-03 01:00,-05:00,-06:00,back,us-canada
+America/Indiana/Marengo,,US,United States,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Marengo,,US,United States,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Marengo,,US,United States,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Marengo,,US,United States,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Marengo,,US,United States,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Marengo,,US,United States,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Marengo,,US,United States,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Marengo,,US,United States,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Marengo,,US,United States,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Marengo,,US,United States,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Petersburg,,US,United States,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Petersburg,,US,United States,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Petersburg,,US,United States,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Petersburg,,US,United States,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Petersburg,,US,United States,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Petersburg,,US,United States,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Petersburg,,US,United States,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Petersburg,,US,United States,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Petersburg,,US,United States,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Petersburg,,US,United States,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Tell_City,,US,United States,2026,2026-03-08T08:00Z,2026-03-08 02:00,2026-03-08 03:00,-06:00,-05:00,forward,us-canada
+America/Indiana/Tell_City,,US,United States,2026,2026-11-01T07:00Z,2026-11-01 02:00,2026-11-01 01:00,-05:00,-06:00,back,us-canada
+America/Indiana/Tell_City,,US,United States,2027,2027-03-14T08:00Z,2027-03-14 02:00,2027-03-14 03:00,-06:00,-05:00,forward,us-canada
+America/Indiana/Tell_City,,US,United States,2027,2027-11-07T07:00Z,2027-11-07 02:00,2027-11-07 01:00,-05:00,-06:00,back,us-canada
+America/Indiana/Tell_City,,US,United States,2028,2028-03-12T08:00Z,2028-03-12 02:00,2028-03-12 03:00,-06:00,-05:00,forward,us-canada
+America/Indiana/Tell_City,,US,United States,2028,2028-11-05T07:00Z,2028-11-05 02:00,2028-11-05 01:00,-05:00,-06:00,back,us-canada
+America/Indiana/Tell_City,,US,United States,2029,2029-03-11T08:00Z,2029-03-11 02:00,2029-03-11 03:00,-06:00,-05:00,forward,us-canada
+America/Indiana/Tell_City,,US,United States,2029,2029-11-04T07:00Z,2029-11-04 02:00,2029-11-04 01:00,-05:00,-06:00,back,us-canada
+America/Indiana/Tell_City,,US,United States,2030,2030-03-10T08:00Z,2030-03-10 02:00,2030-03-10 03:00,-06:00,-05:00,forward,us-canada
+America/Indiana/Tell_City,,US,United States,2030,2030-11-03T07:00Z,2030-11-03 02:00,2030-11-03 01:00,-05:00,-06:00,back,us-canada
+America/Indiana/Vevay,,US,United States,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Vevay,,US,United States,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Vevay,,US,United States,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Vevay,,US,United States,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Vevay,,US,United States,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Vevay,,US,United States,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Vevay,,US,United States,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Vevay,,US,United States,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Vevay,,US,United States,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Vevay,,US,United States,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Vincennes,,US,United States,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Vincennes,,US,United States,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Vincennes,,US,United States,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Vincennes,,US,United States,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Vincennes,,US,United States,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Vincennes,,US,United States,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Vincennes,,US,United States,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Vincennes,,US,United States,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Vincennes,,US,United States,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Vincennes,,US,United States,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Winamac,,US,United States,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Winamac,,US,United States,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Winamac,,US,United States,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Winamac,,US,United States,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Winamac,,US,United States,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Winamac,,US,United States,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Winamac,,US,United States,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Winamac,,US,United States,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Indiana/Winamac,,US,United States,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Indiana/Winamac,,US,United States,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Inuvik,,CA,Canada,2026,2026-03-08T09:00Z,2026-03-08 02:00,2026-03-08 03:00,-07:00,-06:00,forward,us-canada
+America/Inuvik,,CA,Canada,2026,2026-11-01T08:00Z,2026-11-01 02:00,2026-11-01 01:00,-06:00,-07:00,back,us-canada
+America/Inuvik,,CA,Canada,2027,2027-03-14T09:00Z,2027-03-14 02:00,2027-03-14 03:00,-07:00,-06:00,forward,us-canada
+America/Inuvik,,CA,Canada,2027,2027-11-07T08:00Z,2027-11-07 02:00,2027-11-07 01:00,-06:00,-07:00,back,us-canada
+America/Inuvik,,CA,Canada,2028,2028-03-12T09:00Z,2028-03-12 02:00,2028-03-12 03:00,-07:00,-06:00,forward,us-canada
+America/Inuvik,,CA,Canada,2028,2028-11-05T08:00Z,2028-11-05 02:00,2028-11-05 01:00,-06:00,-07:00,back,us-canada
+America/Inuvik,,CA,Canada,2029,2029-03-11T09:00Z,2029-03-11 02:00,2029-03-11 03:00,-07:00,-06:00,forward,us-canada
+America/Inuvik,,CA,Canada,2029,2029-11-04T08:00Z,2029-11-04 02:00,2029-11-04 01:00,-06:00,-07:00,back,us-canada
+America/Inuvik,,CA,Canada,2030,2030-03-10T09:00Z,2030-03-10 02:00,2030-03-10 03:00,-07:00,-06:00,forward,us-canada
+America/Inuvik,,CA,Canada,2030,2030-11-03T08:00Z,2030-11-03 02:00,2030-11-03 01:00,-06:00,-07:00,back,us-canada
+America/Iqaluit,,CA,Canada,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Iqaluit,,CA,Canada,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Iqaluit,,CA,Canada,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Iqaluit,,CA,Canada,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Iqaluit,,CA,Canada,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Iqaluit,,CA,Canada,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Iqaluit,,CA,Canada,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Iqaluit,,CA,Canada,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Iqaluit,,CA,Canada,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Iqaluit,,CA,Canada,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Juneau,,US,United States,2026,2026-03-08T11:00Z,2026-03-08 02:00,2026-03-08 03:00,-09:00,-08:00,forward,us-canada
+America/Juneau,,US,United States,2026,2026-11-01T10:00Z,2026-11-01 02:00,2026-11-01 01:00,-08:00,-09:00,back,us-canada
+America/Juneau,,US,United States,2027,2027-03-14T11:00Z,2027-03-14 02:00,2027-03-14 03:00,-09:00,-08:00,forward,us-canada
+America/Juneau,,US,United States,2027,2027-11-07T10:00Z,2027-11-07 02:00,2027-11-07 01:00,-08:00,-09:00,back,us-canada
+America/Juneau,,US,United States,2028,2028-03-12T11:00Z,2028-03-12 02:00,2028-03-12 03:00,-09:00,-08:00,forward,us-canada
+America/Juneau,,US,United States,2028,2028-11-05T10:00Z,2028-11-05 02:00,2028-11-05 01:00,-08:00,-09:00,back,us-canada
+America/Juneau,,US,United States,2029,2029-03-11T11:00Z,2029-03-11 02:00,2029-03-11 03:00,-09:00,-08:00,forward,us-canada
+America/Juneau,,US,United States,2029,2029-11-04T10:00Z,2029-11-04 02:00,2029-11-04 01:00,-08:00,-09:00,back,us-canada
+America/Juneau,,US,United States,2030,2030-03-10T11:00Z,2030-03-10 02:00,2030-03-10 03:00,-09:00,-08:00,forward,us-canada
+America/Juneau,,US,United States,2030,2030-11-03T10:00Z,2030-11-03 02:00,2030-11-03 01:00,-08:00,-09:00,back,us-canada
+America/Kentucky/Louisville,America/Louisville,US,United States,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Kentucky/Louisville,America/Louisville,US,United States,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Kentucky/Louisville,America/Louisville,US,United States,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Kentucky/Louisville,America/Louisville,US,United States,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Kentucky/Louisville,America/Louisville,US,United States,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Kentucky/Louisville,America/Louisville,US,United States,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Kentucky/Louisville,America/Louisville,US,United States,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Kentucky/Louisville,America/Louisville,US,United States,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Kentucky/Louisville,America/Louisville,US,United States,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Kentucky/Louisville,America/Louisville,US,United States,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Kentucky/Monticello,,US,United States,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Kentucky/Monticello,,US,United States,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Kentucky/Monticello,,US,United States,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Kentucky/Monticello,,US,United States,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Kentucky/Monticello,,US,United States,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Kentucky/Monticello,,US,United States,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Kentucky/Monticello,,US,United States,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Kentucky/Monticello,,US,United States,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Kentucky/Monticello,,US,United States,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Kentucky/Monticello,,US,United States,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Los_Angeles,,US,United States,2026,2026-03-08T10:00Z,2026-03-08 02:00,2026-03-08 03:00,-08:00,-07:00,forward,us-canada
+America/Los_Angeles,,US,United States,2026,2026-11-01T09:00Z,2026-11-01 02:00,2026-11-01 01:00,-07:00,-08:00,back,us-canada
+America/Los_Angeles,,US,United States,2027,2027-03-14T10:00Z,2027-03-14 02:00,2027-03-14 03:00,-08:00,-07:00,forward,us-canada
+America/Los_Angeles,,US,United States,2027,2027-11-07T09:00Z,2027-11-07 02:00,2027-11-07 01:00,-07:00,-08:00,back,us-canada
+America/Los_Angeles,,US,United States,2028,2028-03-12T10:00Z,2028-03-12 02:00,2028-03-12 03:00,-08:00,-07:00,forward,us-canada
+America/Los_Angeles,,US,United States,2028,2028-11-05T09:00Z,2028-11-05 02:00,2028-11-05 01:00,-07:00,-08:00,back,us-canada
+America/Los_Angeles,,US,United States,2029,2029-03-11T10:00Z,2029-03-11 02:00,2029-03-11 03:00,-08:00,-07:00,forward,us-canada
+America/Los_Angeles,,US,United States,2029,2029-11-04T09:00Z,2029-11-04 02:00,2029-11-04 01:00,-07:00,-08:00,back,us-canada
+America/Los_Angeles,,US,United States,2030,2030-03-10T10:00Z,2030-03-10 02:00,2030-03-10 03:00,-08:00,-07:00,forward,us-canada
+America/Los_Angeles,,US,United States,2030,2030-11-03T09:00Z,2030-11-03 02:00,2030-11-03 01:00,-07:00,-08:00,back,us-canada
+America/Matamoros,,MX,Mexico,2026,2026-03-08T08:00Z,2026-03-08 02:00,2026-03-08 03:00,-06:00,-05:00,forward,us-canada
+America/Matamoros,,MX,Mexico,2026,2026-11-01T07:00Z,2026-11-01 02:00,2026-11-01 01:00,-05:00,-06:00,back,us-canada
+America/Matamoros,,MX,Mexico,2027,2027-03-14T08:00Z,2027-03-14 02:00,2027-03-14 03:00,-06:00,-05:00,forward,us-canada
+America/Matamoros,,MX,Mexico,2027,2027-11-07T07:00Z,2027-11-07 02:00,2027-11-07 01:00,-05:00,-06:00,back,us-canada
+America/Matamoros,,MX,Mexico,2028,2028-03-12T08:00Z,2028-03-12 02:00,2028-03-12 03:00,-06:00,-05:00,forward,us-canada
+America/Matamoros,,MX,Mexico,2028,2028-11-05T07:00Z,2028-11-05 02:00,2028-11-05 01:00,-05:00,-06:00,back,us-canada
+America/Matamoros,,MX,Mexico,2029,2029-03-11T08:00Z,2029-03-11 02:00,2029-03-11 03:00,-06:00,-05:00,forward,us-canada
+America/Matamoros,,MX,Mexico,2029,2029-11-04T07:00Z,2029-11-04 02:00,2029-11-04 01:00,-05:00,-06:00,back,us-canada
+America/Matamoros,,MX,Mexico,2030,2030-03-10T08:00Z,2030-03-10 02:00,2030-03-10 03:00,-06:00,-05:00,forward,us-canada
+America/Matamoros,,MX,Mexico,2030,2030-11-03T07:00Z,2030-11-03 02:00,2030-11-03 01:00,-05:00,-06:00,back,us-canada
+America/Menominee,,US,United States,2026,2026-03-08T08:00Z,2026-03-08 02:00,2026-03-08 03:00,-06:00,-05:00,forward,us-canada
+America/Menominee,,US,United States,2026,2026-11-01T07:00Z,2026-11-01 02:00,2026-11-01 01:00,-05:00,-06:00,back,us-canada
+America/Menominee,,US,United States,2027,2027-03-14T08:00Z,2027-03-14 02:00,2027-03-14 03:00,-06:00,-05:00,forward,us-canada
+America/Menominee,,US,United States,2027,2027-11-07T07:00Z,2027-11-07 02:00,2027-11-07 01:00,-05:00,-06:00,back,us-canada
+America/Menominee,,US,United States,2028,2028-03-12T08:00Z,2028-03-12 02:00,2028-03-12 03:00,-06:00,-05:00,forward,us-canada
+America/Menominee,,US,United States,2028,2028-11-05T07:00Z,2028-11-05 02:00,2028-11-05 01:00,-05:00,-06:00,back,us-canada
+America/Menominee,,US,United States,2029,2029-03-11T08:00Z,2029-03-11 02:00,2029-03-11 03:00,-06:00,-05:00,forward,us-canada
+America/Menominee,,US,United States,2029,2029-11-04T07:00Z,2029-11-04 02:00,2029-11-04 01:00,-05:00,-06:00,back,us-canada
+America/Menominee,,US,United States,2030,2030-03-10T08:00Z,2030-03-10 02:00,2030-03-10 03:00,-06:00,-05:00,forward,us-canada
+America/Menominee,,US,United States,2030,2030-11-03T07:00Z,2030-11-03 02:00,2030-11-03 01:00,-05:00,-06:00,back,us-canada
+America/Metlakatla,,US,United States,2026,2026-03-08T11:00Z,2026-03-08 02:00,2026-03-08 03:00,-09:00,-08:00,forward,us-canada
+America/Metlakatla,,US,United States,2026,2026-11-01T10:00Z,2026-11-01 02:00,2026-11-01 01:00,-08:00,-09:00,back,us-canada
+America/Metlakatla,,US,United States,2027,2027-03-14T11:00Z,2027-03-14 02:00,2027-03-14 03:00,-09:00,-08:00,forward,us-canada
+America/Metlakatla,,US,United States,2027,2027-11-07T10:00Z,2027-11-07 02:00,2027-11-07 01:00,-08:00,-09:00,back,us-canada
+America/Metlakatla,,US,United States,2028,2028-03-12T11:00Z,2028-03-12 02:00,2028-03-12 03:00,-09:00,-08:00,forward,us-canada
+America/Metlakatla,,US,United States,2028,2028-11-05T10:00Z,2028-11-05 02:00,2028-11-05 01:00,-08:00,-09:00,back,us-canada
+America/Metlakatla,,US,United States,2029,2029-03-11T11:00Z,2029-03-11 02:00,2029-03-11 03:00,-09:00,-08:00,forward,us-canada
+America/Metlakatla,,US,United States,2029,2029-11-04T10:00Z,2029-11-04 02:00,2029-11-04 01:00,-08:00,-09:00,back,us-canada
+America/Metlakatla,,US,United States,2030,2030-03-10T11:00Z,2030-03-10 02:00,2030-03-10 03:00,-09:00,-08:00,forward,us-canada
+America/Metlakatla,,US,United States,2030,2030-11-03T10:00Z,2030-11-03 02:00,2030-11-03 01:00,-08:00,-09:00,back,us-canada
+America/Miquelon,,PM,St. Pierre & Miquelon,2026,2026-03-08T05:00Z,2026-03-08 02:00,2026-03-08 03:00,-03:00,-02:00,forward,us-canada
+America/Miquelon,,PM,St. Pierre & Miquelon,2026,2026-11-01T04:00Z,2026-11-01 02:00,2026-11-01 01:00,-02:00,-03:00,back,us-canada
+America/Miquelon,,PM,St. Pierre & Miquelon,2027,2027-03-14T05:00Z,2027-03-14 02:00,2027-03-14 03:00,-03:00,-02:00,forward,us-canada
+America/Miquelon,,PM,St. Pierre & Miquelon,2027,2027-11-07T04:00Z,2027-11-07 02:00,2027-11-07 01:00,-02:00,-03:00,back,us-canada
+America/Miquelon,,PM,St. Pierre & Miquelon,2028,2028-03-12T05:00Z,2028-03-12 02:00,2028-03-12 03:00,-03:00,-02:00,forward,us-canada
+America/Miquelon,,PM,St. Pierre & Miquelon,2028,2028-11-05T04:00Z,2028-11-05 02:00,2028-11-05 01:00,-02:00,-03:00,back,us-canada
+America/Miquelon,,PM,St. Pierre & Miquelon,2029,2029-03-11T05:00Z,2029-03-11 02:00,2029-03-11 03:00,-03:00,-02:00,forward,us-canada
+America/Miquelon,,PM,St. Pierre & Miquelon,2029,2029-11-04T04:00Z,2029-11-04 02:00,2029-11-04 01:00,-02:00,-03:00,back,us-canada
+America/Miquelon,,PM,St. Pierre & Miquelon,2030,2030-03-10T05:00Z,2030-03-10 02:00,2030-03-10 03:00,-03:00,-02:00,forward,us-canada
+America/Miquelon,,PM,St. Pierre & Miquelon,2030,2030-11-03T04:00Z,2030-11-03 02:00,2030-11-03 01:00,-02:00,-03:00,back,us-canada
+America/Moncton,,CA,Canada,2026,2026-03-08T06:00Z,2026-03-08 02:00,2026-03-08 03:00,-04:00,-03:00,forward,us-canada
+America/Moncton,,CA,Canada,2026,2026-11-01T05:00Z,2026-11-01 02:00,2026-11-01 01:00,-03:00,-04:00,back,us-canada
+America/Moncton,,CA,Canada,2027,2027-03-14T06:00Z,2027-03-14 02:00,2027-03-14 03:00,-04:00,-03:00,forward,us-canada
+America/Moncton,,CA,Canada,2027,2027-11-07T05:00Z,2027-11-07 02:00,2027-11-07 01:00,-03:00,-04:00,back,us-canada
+America/Moncton,,CA,Canada,2028,2028-03-12T06:00Z,2028-03-12 02:00,2028-03-12 03:00,-04:00,-03:00,forward,us-canada
+America/Moncton,,CA,Canada,2028,2028-11-05T05:00Z,2028-11-05 02:00,2028-11-05 01:00,-03:00,-04:00,back,us-canada
+America/Moncton,,CA,Canada,2029,2029-03-11T06:00Z,2029-03-11 02:00,2029-03-11 03:00,-04:00,-03:00,forward,us-canada
+America/Moncton,,CA,Canada,2029,2029-11-04T05:00Z,2029-11-04 02:00,2029-11-04 01:00,-03:00,-04:00,back,us-canada
+America/Moncton,,CA,Canada,2030,2030-03-10T06:00Z,2030-03-10 02:00,2030-03-10 03:00,-04:00,-03:00,forward,us-canada
+America/Moncton,,CA,Canada,2030,2030-11-03T05:00Z,2030-11-03 02:00,2030-11-03 01:00,-03:00,-04:00,back,us-canada
+America/Nassau,,BS,Bahamas,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Nassau,,BS,Bahamas,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Nassau,,BS,Bahamas,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Nassau,,BS,Bahamas,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Nassau,,BS,Bahamas,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Nassau,,BS,Bahamas,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Nassau,,BS,Bahamas,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Nassau,,BS,Bahamas,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Nassau,,BS,Bahamas,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Nassau,,BS,Bahamas,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/New_York,,US,United States,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/New_York,,US,United States,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/New_York,,US,United States,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/New_York,,US,United States,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/New_York,,US,United States,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/New_York,,US,United States,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/New_York,,US,United States,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/New_York,,US,United States,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/New_York,,US,United States,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/New_York,,US,United States,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Nome,,US,United States,2026,2026-03-08T11:00Z,2026-03-08 02:00,2026-03-08 03:00,-09:00,-08:00,forward,us-canada
+America/Nome,,US,United States,2026,2026-11-01T10:00Z,2026-11-01 02:00,2026-11-01 01:00,-08:00,-09:00,back,us-canada
+America/Nome,,US,United States,2027,2027-03-14T11:00Z,2027-03-14 02:00,2027-03-14 03:00,-09:00,-08:00,forward,us-canada
+America/Nome,,US,United States,2027,2027-11-07T10:00Z,2027-11-07 02:00,2027-11-07 01:00,-08:00,-09:00,back,us-canada
+America/Nome,,US,United States,2028,2028-03-12T11:00Z,2028-03-12 02:00,2028-03-12 03:00,-09:00,-08:00,forward,us-canada
+America/Nome,,US,United States,2028,2028-11-05T10:00Z,2028-11-05 02:00,2028-11-05 01:00,-08:00,-09:00,back,us-canada
+America/Nome,,US,United States,2029,2029-03-11T11:00Z,2029-03-11 02:00,2029-03-11 03:00,-09:00,-08:00,forward,us-canada
+America/Nome,,US,United States,2029,2029-11-04T10:00Z,2029-11-04 02:00,2029-11-04 01:00,-08:00,-09:00,back,us-canada
+America/Nome,,US,United States,2030,2030-03-10T11:00Z,2030-03-10 02:00,2030-03-10 03:00,-09:00,-08:00,forward,us-canada
+America/Nome,,US,United States,2030,2030-11-03T10:00Z,2030-11-03 02:00,2030-11-03 01:00,-08:00,-09:00,back,us-canada
+America/North_Dakota/Beulah,,US,United States,2026,2026-03-08T08:00Z,2026-03-08 02:00,2026-03-08 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/Beulah,,US,United States,2026,2026-11-01T07:00Z,2026-11-01 02:00,2026-11-01 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/Beulah,,US,United States,2027,2027-03-14T08:00Z,2027-03-14 02:00,2027-03-14 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/Beulah,,US,United States,2027,2027-11-07T07:00Z,2027-11-07 02:00,2027-11-07 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/Beulah,,US,United States,2028,2028-03-12T08:00Z,2028-03-12 02:00,2028-03-12 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/Beulah,,US,United States,2028,2028-11-05T07:00Z,2028-11-05 02:00,2028-11-05 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/Beulah,,US,United States,2029,2029-03-11T08:00Z,2029-03-11 02:00,2029-03-11 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/Beulah,,US,United States,2029,2029-11-04T07:00Z,2029-11-04 02:00,2029-11-04 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/Beulah,,US,United States,2030,2030-03-10T08:00Z,2030-03-10 02:00,2030-03-10 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/Beulah,,US,United States,2030,2030-11-03T07:00Z,2030-11-03 02:00,2030-11-03 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/Center,,US,United States,2026,2026-03-08T08:00Z,2026-03-08 02:00,2026-03-08 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/Center,,US,United States,2026,2026-11-01T07:00Z,2026-11-01 02:00,2026-11-01 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/Center,,US,United States,2027,2027-03-14T08:00Z,2027-03-14 02:00,2027-03-14 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/Center,,US,United States,2027,2027-11-07T07:00Z,2027-11-07 02:00,2027-11-07 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/Center,,US,United States,2028,2028-03-12T08:00Z,2028-03-12 02:00,2028-03-12 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/Center,,US,United States,2028,2028-11-05T07:00Z,2028-11-05 02:00,2028-11-05 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/Center,,US,United States,2029,2029-03-11T08:00Z,2029-03-11 02:00,2029-03-11 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/Center,,US,United States,2029,2029-11-04T07:00Z,2029-11-04 02:00,2029-11-04 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/Center,,US,United States,2030,2030-03-10T08:00Z,2030-03-10 02:00,2030-03-10 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/Center,,US,United States,2030,2030-11-03T07:00Z,2030-11-03 02:00,2030-11-03 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/New_Salem,,US,United States,2026,2026-03-08T08:00Z,2026-03-08 02:00,2026-03-08 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/New_Salem,,US,United States,2026,2026-11-01T07:00Z,2026-11-01 02:00,2026-11-01 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/New_Salem,,US,United States,2027,2027-03-14T08:00Z,2027-03-14 02:00,2027-03-14 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/New_Salem,,US,United States,2027,2027-11-07T07:00Z,2027-11-07 02:00,2027-11-07 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/New_Salem,,US,United States,2028,2028-03-12T08:00Z,2028-03-12 02:00,2028-03-12 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/New_Salem,,US,United States,2028,2028-11-05T07:00Z,2028-11-05 02:00,2028-11-05 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/New_Salem,,US,United States,2029,2029-03-11T08:00Z,2029-03-11 02:00,2029-03-11 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/New_Salem,,US,United States,2029,2029-11-04T07:00Z,2029-11-04 02:00,2029-11-04 01:00,-05:00,-06:00,back,us-canada
+America/North_Dakota/New_Salem,,US,United States,2030,2030-03-10T08:00Z,2030-03-10 02:00,2030-03-10 03:00,-06:00,-05:00,forward,us-canada
+America/North_Dakota/New_Salem,,US,United States,2030,2030-11-03T07:00Z,2030-11-03 02:00,2030-11-03 01:00,-05:00,-06:00,back,us-canada
+America/Nuuk,America/Godthab,GL,Greenland,2026,2026-03-29T01:00Z,2026-03-28 23:00,2026-03-29 00:00,-02:00,-01:00,forward,greenland
+America/Nuuk,America/Godthab,GL,Greenland,2026,2026-10-25T01:00Z,2026-10-25 00:00,2026-10-24 23:00,-01:00,-02:00,back,greenland
+America/Nuuk,America/Godthab,GL,Greenland,2027,2027-03-28T01:00Z,2027-03-27 23:00,2027-03-28 00:00,-02:00,-01:00,forward,greenland
+America/Nuuk,America/Godthab,GL,Greenland,2027,2027-10-31T01:00Z,2027-10-31 00:00,2027-10-30 23:00,-01:00,-02:00,back,greenland
+America/Nuuk,America/Godthab,GL,Greenland,2028,2028-03-26T01:00Z,2028-03-25 23:00,2028-03-26 00:00,-02:00,-01:00,forward,greenland
+America/Nuuk,America/Godthab,GL,Greenland,2028,2028-10-29T01:00Z,2028-10-29 00:00,2028-10-28 23:00,-01:00,-02:00,back,greenland
+America/Nuuk,America/Godthab,GL,Greenland,2029,2029-03-25T01:00Z,2029-03-24 23:00,2029-03-25 00:00,-02:00,-01:00,forward,greenland
+America/Nuuk,America/Godthab,GL,Greenland,2029,2029-10-28T01:00Z,2029-10-28 00:00,2029-10-27 23:00,-01:00,-02:00,back,greenland
+America/Nuuk,America/Godthab,GL,Greenland,2030,2030-03-31T01:00Z,2030-03-30 23:00,2030-03-31 00:00,-02:00,-01:00,forward,greenland
+America/Nuuk,America/Godthab,GL,Greenland,2030,2030-10-27T01:00Z,2030-10-27 00:00,2030-10-26 23:00,-01:00,-02:00,back,greenland
+America/Ojinaga,,MX,Mexico,2026,2026-03-08T08:00Z,2026-03-08 02:00,2026-03-08 03:00,-06:00,-05:00,forward,us-canada
+America/Ojinaga,,MX,Mexico,2026,2026-11-01T07:00Z,2026-11-01 02:00,2026-11-01 01:00,-05:00,-06:00,back,us-canada
+America/Ojinaga,,MX,Mexico,2027,2027-03-14T08:00Z,2027-03-14 02:00,2027-03-14 03:00,-06:00,-05:00,forward,us-canada
+America/Ojinaga,,MX,Mexico,2027,2027-11-07T07:00Z,2027-11-07 02:00,2027-11-07 01:00,-05:00,-06:00,back,us-canada
+America/Ojinaga,,MX,Mexico,2028,2028-03-12T08:00Z,2028-03-12 02:00,2028-03-12 03:00,-06:00,-05:00,forward,us-canada
+America/Ojinaga,,MX,Mexico,2028,2028-11-05T07:00Z,2028-11-05 02:00,2028-11-05 01:00,-05:00,-06:00,back,us-canada
+America/Ojinaga,,MX,Mexico,2029,2029-03-11T08:00Z,2029-03-11 02:00,2029-03-11 03:00,-06:00,-05:00,forward,us-canada
+America/Ojinaga,,MX,Mexico,2029,2029-11-04T07:00Z,2029-11-04 02:00,2029-11-04 01:00,-05:00,-06:00,back,us-canada
+America/Ojinaga,,MX,Mexico,2030,2030-03-10T08:00Z,2030-03-10 02:00,2030-03-10 03:00,-06:00,-05:00,forward,us-canada
+America/Ojinaga,,MX,Mexico,2030,2030-11-03T07:00Z,2030-11-03 02:00,2030-11-03 01:00,-05:00,-06:00,back,us-canada
+America/Port-au-Prince,,HT,Haiti,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Port-au-Prince,,HT,Haiti,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Port-au-Prince,,HT,Haiti,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Port-au-Prince,,HT,Haiti,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Port-au-Prince,,HT,Haiti,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Port-au-Prince,,HT,Haiti,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Port-au-Prince,,HT,Haiti,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Port-au-Prince,,HT,Haiti,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Port-au-Prince,,HT,Haiti,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Port-au-Prince,,HT,Haiti,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Rankin_Inlet,,CA,Canada,2026,2026-03-08T08:00Z,2026-03-08 02:00,2026-03-08 03:00,-06:00,-05:00,forward,us-canada
+America/Rankin_Inlet,,CA,Canada,2026,2026-11-01T07:00Z,2026-11-01 02:00,2026-11-01 01:00,-05:00,-06:00,back,us-canada
+America/Rankin_Inlet,,CA,Canada,2027,2027-03-14T08:00Z,2027-03-14 02:00,2027-03-14 03:00,-06:00,-05:00,forward,us-canada
+America/Rankin_Inlet,,CA,Canada,2027,2027-11-07T07:00Z,2027-11-07 02:00,2027-11-07 01:00,-05:00,-06:00,back,us-canada
+America/Rankin_Inlet,,CA,Canada,2028,2028-03-12T08:00Z,2028-03-12 02:00,2028-03-12 03:00,-06:00,-05:00,forward,us-canada
+America/Rankin_Inlet,,CA,Canada,2028,2028-11-05T07:00Z,2028-11-05 02:00,2028-11-05 01:00,-05:00,-06:00,back,us-canada
+America/Rankin_Inlet,,CA,Canada,2029,2029-03-11T08:00Z,2029-03-11 02:00,2029-03-11 03:00,-06:00,-05:00,forward,us-canada
+America/Rankin_Inlet,,CA,Canada,2029,2029-11-04T07:00Z,2029-11-04 02:00,2029-11-04 01:00,-05:00,-06:00,back,us-canada
+America/Rankin_Inlet,,CA,Canada,2030,2030-03-10T08:00Z,2030-03-10 02:00,2030-03-10 03:00,-06:00,-05:00,forward,us-canada
+America/Rankin_Inlet,,CA,Canada,2030,2030-11-03T07:00Z,2030-11-03 02:00,2030-11-03 01:00,-05:00,-06:00,back,us-canada
+America/Resolute,,CA,Canada,2026,2026-03-08T08:00Z,2026-03-08 02:00,2026-03-08 03:00,-06:00,-05:00,forward,us-canada
+America/Resolute,,CA,Canada,2026,2026-11-01T07:00Z,2026-11-01 02:00,2026-11-01 01:00,-05:00,-06:00,back,us-canada
+America/Resolute,,CA,Canada,2027,2027-03-14T08:00Z,2027-03-14 02:00,2027-03-14 03:00,-06:00,-05:00,forward,us-canada
+America/Resolute,,CA,Canada,2027,2027-11-07T07:00Z,2027-11-07 02:00,2027-11-07 01:00,-05:00,-06:00,back,us-canada
+America/Resolute,,CA,Canada,2028,2028-03-12T08:00Z,2028-03-12 02:00,2028-03-12 03:00,-06:00,-05:00,forward,us-canada
+America/Resolute,,CA,Canada,2028,2028-11-05T07:00Z,2028-11-05 02:00,2028-11-05 01:00,-05:00,-06:00,back,us-canada
+America/Resolute,,CA,Canada,2029,2029-03-11T08:00Z,2029-03-11 02:00,2029-03-11 03:00,-06:00,-05:00,forward,us-canada
+America/Resolute,,CA,Canada,2029,2029-11-04T07:00Z,2029-11-04 02:00,2029-11-04 01:00,-05:00,-06:00,back,us-canada
+America/Resolute,,CA,Canada,2030,2030-03-10T08:00Z,2030-03-10 02:00,2030-03-10 03:00,-06:00,-05:00,forward,us-canada
+America/Resolute,,CA,Canada,2030,2030-11-03T07:00Z,2030-11-03 02:00,2030-11-03 01:00,-05:00,-06:00,back,us-canada
+America/Santiago,,CL,Chile,2026,2026-04-05T03:00Z,2026-04-05 00:00,2026-04-04 23:00,-03:00,-04:00,back,chile
+America/Santiago,,CL,Chile,2026,2026-09-06T04:00Z,2026-09-06 00:00,2026-09-06 01:00,-04:00,-03:00,forward,chile
+America/Santiago,,CL,Chile,2027,2027-04-04T03:00Z,2027-04-04 00:00,2027-04-03 23:00,-03:00,-04:00,back,chile
+America/Santiago,,CL,Chile,2027,2027-09-05T04:00Z,2027-09-05 00:00,2027-09-05 01:00,-04:00,-03:00,forward,chile
+America/Santiago,,CL,Chile,2028,2028-04-02T03:00Z,2028-04-02 00:00,2028-04-01 23:00,-03:00,-04:00,back,chile
+America/Santiago,,CL,Chile,2028,2028-09-03T04:00Z,2028-09-03 00:00,2028-09-03 01:00,-04:00,-03:00,forward,chile
+America/Santiago,,CL,Chile,2029,2029-04-08T03:00Z,2029-04-08 00:00,2029-04-07 23:00,-03:00,-04:00,back,chile
+America/Santiago,,CL,Chile,2029,2029-09-02T04:00Z,2029-09-02 00:00,2029-09-02 01:00,-04:00,-03:00,forward,chile
+America/Santiago,,CL,Chile,2030,2030-04-07T03:00Z,2030-04-07 00:00,2030-04-06 23:00,-03:00,-04:00,back,chile
+America/Santiago,,CL,Chile,2030,2030-09-08T04:00Z,2030-09-08 00:00,2030-09-08 01:00,-04:00,-03:00,forward,chile
+America/Scoresbysund,,GL,Greenland,2026,2026-03-29T01:00Z,2026-03-28 23:00,2026-03-29 00:00,-02:00,-01:00,forward,greenland
+America/Scoresbysund,,GL,Greenland,2026,2026-10-25T01:00Z,2026-10-25 00:00,2026-10-24 23:00,-01:00,-02:00,back,greenland
+America/Scoresbysund,,GL,Greenland,2027,2027-03-28T01:00Z,2027-03-27 23:00,2027-03-28 00:00,-02:00,-01:00,forward,greenland
+America/Scoresbysund,,GL,Greenland,2027,2027-10-31T01:00Z,2027-10-31 00:00,2027-10-30 23:00,-01:00,-02:00,back,greenland
+America/Scoresbysund,,GL,Greenland,2028,2028-03-26T01:00Z,2028-03-25 23:00,2028-03-26 00:00,-02:00,-01:00,forward,greenland
+America/Scoresbysund,,GL,Greenland,2028,2028-10-29T01:00Z,2028-10-29 00:00,2028-10-28 23:00,-01:00,-02:00,back,greenland
+America/Scoresbysund,,GL,Greenland,2029,2029-03-25T01:00Z,2029-03-24 23:00,2029-03-25 00:00,-02:00,-01:00,forward,greenland
+America/Scoresbysund,,GL,Greenland,2029,2029-10-28T01:00Z,2029-10-28 00:00,2029-10-27 23:00,-01:00,-02:00,back,greenland
+America/Scoresbysund,,GL,Greenland,2030,2030-03-31T01:00Z,2030-03-30 23:00,2030-03-31 00:00,-02:00,-01:00,forward,greenland
+America/Scoresbysund,,GL,Greenland,2030,2030-10-27T01:00Z,2030-10-27 00:00,2030-10-26 23:00,-01:00,-02:00,back,greenland
+America/Sitka,,US,United States,2026,2026-03-08T11:00Z,2026-03-08 02:00,2026-03-08 03:00,-09:00,-08:00,forward,us-canada
+America/Sitka,,US,United States,2026,2026-11-01T10:00Z,2026-11-01 02:00,2026-11-01 01:00,-08:00,-09:00,back,us-canada
+America/Sitka,,US,United States,2027,2027-03-14T11:00Z,2027-03-14 02:00,2027-03-14 03:00,-09:00,-08:00,forward,us-canada
+America/Sitka,,US,United States,2027,2027-11-07T10:00Z,2027-11-07 02:00,2027-11-07 01:00,-08:00,-09:00,back,us-canada
+America/Sitka,,US,United States,2028,2028-03-12T11:00Z,2028-03-12 02:00,2028-03-12 03:00,-09:00,-08:00,forward,us-canada
+America/Sitka,,US,United States,2028,2028-11-05T10:00Z,2028-11-05 02:00,2028-11-05 01:00,-08:00,-09:00,back,us-canada
+America/Sitka,,US,United States,2029,2029-03-11T11:00Z,2029-03-11 02:00,2029-03-11 03:00,-09:00,-08:00,forward,us-canada
+America/Sitka,,US,United States,2029,2029-11-04T10:00Z,2029-11-04 02:00,2029-11-04 01:00,-08:00,-09:00,back,us-canada
+America/Sitka,,US,United States,2030,2030-03-10T11:00Z,2030-03-10 02:00,2030-03-10 03:00,-09:00,-08:00,forward,us-canada
+America/Sitka,,US,United States,2030,2030-11-03T10:00Z,2030-11-03 02:00,2030-11-03 01:00,-08:00,-09:00,back,us-canada
+America/St_Johns,,CA,Canada,2026,2026-03-08T05:30Z,2026-03-08 02:00,2026-03-08 03:00,-03:30,-02:30,forward,us-canada
+America/St_Johns,,CA,Canada,2026,2026-11-01T04:30Z,2026-11-01 02:00,2026-11-01 01:00,-02:30,-03:30,back,us-canada
+America/St_Johns,,CA,Canada,2027,2027-03-14T05:30Z,2027-03-14 02:00,2027-03-14 03:00,-03:30,-02:30,forward,us-canada
+America/St_Johns,,CA,Canada,2027,2027-11-07T04:30Z,2027-11-07 02:00,2027-11-07 01:00,-02:30,-03:30,back,us-canada
+America/St_Johns,,CA,Canada,2028,2028-03-12T05:30Z,2028-03-12 02:00,2028-03-12 03:00,-03:30,-02:30,forward,us-canada
+America/St_Johns,,CA,Canada,2028,2028-11-05T04:30Z,2028-11-05 02:00,2028-11-05 01:00,-02:30,-03:30,back,us-canada
+America/St_Johns,,CA,Canada,2029,2029-03-11T05:30Z,2029-03-11 02:00,2029-03-11 03:00,-03:30,-02:30,forward,us-canada
+America/St_Johns,,CA,Canada,2029,2029-11-04T04:30Z,2029-11-04 02:00,2029-11-04 01:00,-02:30,-03:30,back,us-canada
+America/St_Johns,,CA,Canada,2030,2030-03-10T05:30Z,2030-03-10 02:00,2030-03-10 03:00,-03:30,-02:30,forward,us-canada
+America/St_Johns,,CA,Canada,2030,2030-11-03T04:30Z,2030-11-03 02:00,2030-11-03 01:00,-02:30,-03:30,back,us-canada
+America/Thule,,GL,Greenland,2026,2026-03-08T06:00Z,2026-03-08 02:00,2026-03-08 03:00,-04:00,-03:00,forward,us-canada
+America/Thule,,GL,Greenland,2026,2026-11-01T05:00Z,2026-11-01 02:00,2026-11-01 01:00,-03:00,-04:00,back,us-canada
+America/Thule,,GL,Greenland,2027,2027-03-14T06:00Z,2027-03-14 02:00,2027-03-14 03:00,-04:00,-03:00,forward,us-canada
+America/Thule,,GL,Greenland,2027,2027-11-07T05:00Z,2027-11-07 02:00,2027-11-07 01:00,-03:00,-04:00,back,us-canada
+America/Thule,,GL,Greenland,2028,2028-03-12T06:00Z,2028-03-12 02:00,2028-03-12 03:00,-04:00,-03:00,forward,us-canada
+America/Thule,,GL,Greenland,2028,2028-11-05T05:00Z,2028-11-05 02:00,2028-11-05 01:00,-03:00,-04:00,back,us-canada
+America/Thule,,GL,Greenland,2029,2029-03-11T06:00Z,2029-03-11 02:00,2029-03-11 03:00,-04:00,-03:00,forward,us-canada
+America/Thule,,GL,Greenland,2029,2029-11-04T05:00Z,2029-11-04 02:00,2029-11-04 01:00,-03:00,-04:00,back,us-canada
+America/Thule,,GL,Greenland,2030,2030-03-10T06:00Z,2030-03-10 02:00,2030-03-10 03:00,-04:00,-03:00,forward,us-canada
+America/Thule,,GL,Greenland,2030,2030-11-03T05:00Z,2030-11-03 02:00,2030-11-03 01:00,-03:00,-04:00,back,us-canada
+America/Tijuana,,MX,Mexico,2026,2026-03-08T10:00Z,2026-03-08 02:00,2026-03-08 03:00,-08:00,-07:00,forward,us-canada
+America/Tijuana,,MX,Mexico,2026,2026-11-01T09:00Z,2026-11-01 02:00,2026-11-01 01:00,-07:00,-08:00,back,us-canada
+America/Tijuana,,MX,Mexico,2027,2027-03-14T10:00Z,2027-03-14 02:00,2027-03-14 03:00,-08:00,-07:00,forward,us-canada
+America/Tijuana,,MX,Mexico,2027,2027-11-07T09:00Z,2027-11-07 02:00,2027-11-07 01:00,-07:00,-08:00,back,us-canada
+America/Tijuana,,MX,Mexico,2028,2028-03-12T10:00Z,2028-03-12 02:00,2028-03-12 03:00,-08:00,-07:00,forward,us-canada
+America/Tijuana,,MX,Mexico,2028,2028-11-05T09:00Z,2028-11-05 02:00,2028-11-05 01:00,-07:00,-08:00,back,us-canada
+America/Tijuana,,MX,Mexico,2029,2029-03-11T10:00Z,2029-03-11 02:00,2029-03-11 03:00,-08:00,-07:00,forward,us-canada
+America/Tijuana,,MX,Mexico,2029,2029-11-04T09:00Z,2029-11-04 02:00,2029-11-04 01:00,-07:00,-08:00,back,us-canada
+America/Tijuana,,MX,Mexico,2030,2030-03-10T10:00Z,2030-03-10 02:00,2030-03-10 03:00,-08:00,-07:00,forward,us-canada
+America/Tijuana,,MX,Mexico,2030,2030-11-03T09:00Z,2030-11-03 02:00,2030-11-03 01:00,-07:00,-08:00,back,us-canada
+America/Toronto,,CA,Canada,2026,2026-03-08T07:00Z,2026-03-08 02:00,2026-03-08 03:00,-05:00,-04:00,forward,us-canada
+America/Toronto,,CA,Canada,2026,2026-11-01T06:00Z,2026-11-01 02:00,2026-11-01 01:00,-04:00,-05:00,back,us-canada
+America/Toronto,,CA,Canada,2027,2027-03-14T07:00Z,2027-03-14 02:00,2027-03-14 03:00,-05:00,-04:00,forward,us-canada
+America/Toronto,,CA,Canada,2027,2027-11-07T06:00Z,2027-11-07 02:00,2027-11-07 01:00,-04:00,-05:00,back,us-canada
+America/Toronto,,CA,Canada,2028,2028-03-12T07:00Z,2028-03-12 02:00,2028-03-12 03:00,-05:00,-04:00,forward,us-canada
+America/Toronto,,CA,Canada,2028,2028-11-05T06:00Z,2028-11-05 02:00,2028-11-05 01:00,-04:00,-05:00,back,us-canada
+America/Toronto,,CA,Canada,2029,2029-03-11T07:00Z,2029-03-11 02:00,2029-03-11 03:00,-05:00,-04:00,forward,us-canada
+America/Toronto,,CA,Canada,2029,2029-11-04T06:00Z,2029-11-04 02:00,2029-11-04 01:00,-04:00,-05:00,back,us-canada
+America/Toronto,,CA,Canada,2030,2030-03-10T07:00Z,2030-03-10 02:00,2030-03-10 03:00,-05:00,-04:00,forward,us-canada
+America/Toronto,,CA,Canada,2030,2030-11-03T06:00Z,2030-11-03 02:00,2030-11-03 01:00,-04:00,-05:00,back,us-canada
+America/Vancouver,,CA,Canada,2026,2026-03-08T10:00Z,2026-03-08 02:00,2026-03-08 03:00,-08:00,-07:00,forward,us-canada
+America/Vancouver,,CA,Canada,2026,2026-11-01T09:00Z,2026-11-01 02:00,2026-11-01 01:00,-07:00,-08:00,back,us-canada
+America/Vancouver,,CA,Canada,2027,2027-03-14T10:00Z,2027-03-14 02:00,2027-03-14 03:00,-08:00,-07:00,forward,us-canada
+America/Vancouver,,CA,Canada,2027,2027-11-07T09:00Z,2027-11-07 02:00,2027-11-07 01:00,-07:00,-08:00,back,us-canada
+America/Vancouver,,CA,Canada,2028,2028-03-12T10:00Z,2028-03-12 02:00,2028-03-12 03:00,-08:00,-07:00,forward,us-canada
+America/Vancouver,,CA,Canada,2028,2028-11-05T09:00Z,2028-11-05 02:00,2028-11-05 01:00,-07:00,-08:00,back,us-canada
+America/Vancouver,,CA,Canada,2029,2029-03-11T10:00Z,2029-03-11 02:00,2029-03-11 03:00,-08:00,-07:00,forward,us-canada
+America/Vancouver,,CA,Canada,2029,2029-11-04T09:00Z,2029-11-04 02:00,2029-11-04 01:00,-07:00,-08:00,back,us-canada
+America/Vancouver,,CA,Canada,2030,2030-03-10T10:00Z,2030-03-10 02:00,2030-03-10 03:00,-08:00,-07:00,forward,us-canada
+America/Vancouver,,CA,Canada,2030,2030-11-03T09:00Z,2030-11-03 02:00,2030-11-03 01:00,-07:00,-08:00,back,us-canada
+America/Winnipeg,,CA,Canada,2026,2026-03-08T08:00Z,2026-03-08 02:00,2026-03-08 03:00,-06:00,-05:00,forward,us-canada
+America/Winnipeg,,CA,Canada,2026,2026-11-01T07:00Z,2026-11-01 02:00,2026-11-01 01:00,-05:00,-06:00,back,us-canada
+America/Winnipeg,,CA,Canada,2027,2027-03-14T08:00Z,2027-03-14 02:00,2027-03-14 03:00,-06:00,-05:00,forward,us-canada
+America/Winnipeg,,CA,Canada,2027,2027-11-07T07:00Z,2027-11-07 02:00,2027-11-07 01:00,-05:00,-06:00,back,us-canada
+America/Winnipeg,,CA,Canada,2028,2028-03-12T08:00Z,2028-03-12 02:00,2028-03-12 03:00,-06:00,-05:00,forward,us-canada
+America/Winnipeg,,CA,Canada,2028,2028-11-05T07:00Z,2028-11-05 02:00,2028-11-05 01:00,-05:00,-06:00,back,us-canada
+America/Winnipeg,,CA,Canada,2029,2029-03-11T08:00Z,2029-03-11 02:00,2029-03-11 03:00,-06:00,-05:00,forward,us-canada
+America/Winnipeg,,CA,Canada,2029,2029-11-04T07:00Z,2029-11-04 02:00,2029-11-04 01:00,-05:00,-06:00,back,us-canada
+America/Winnipeg,,CA,Canada,2030,2030-03-10T08:00Z,2030-03-10 02:00,2030-03-10 03:00,-06:00,-05:00,forward,us-canada
+America/Winnipeg,,CA,Canada,2030,2030-11-03T07:00Z,2030-11-03 02:00,2030-11-03 01:00,-05:00,-06:00,back,us-canada
+America/Yakutat,,US,United States,2026,2026-03-08T11:00Z,2026-03-08 02:00,2026-03-08 03:00,-09:00,-08:00,forward,us-canada
+America/Yakutat,,US,United States,2026,2026-11-01T10:00Z,2026-11-01 02:00,2026-11-01 01:00,-08:00,-09:00,back,us-canada
+America/Yakutat,,US,United States,2027,2027-03-14T11:00Z,2027-03-14 02:00,2027-03-14 03:00,-09:00,-08:00,forward,us-canada
+America/Yakutat,,US,United States,2027,2027-11-07T10:00Z,2027-11-07 02:00,2027-11-07 01:00,-08:00,-09:00,back,us-canada
+America/Yakutat,,US,United States,2028,2028-03-12T11:00Z,2028-03-12 02:00,2028-03-12 03:00,-09:00,-08:00,forward,us-canada
+America/Yakutat,,US,United States,2028,2028-11-05T10:00Z,2028-11-05 02:00,2028-11-05 01:00,-08:00,-09:00,back,us-canada
+America/Yakutat,,US,United States,2029,2029-03-11T11:00Z,2029-03-11 02:00,2029-03-11 03:00,-09:00,-08:00,forward,us-canada
+America/Yakutat,,US,United States,2029,2029-11-04T10:00Z,2029-11-04 02:00,2029-11-04 01:00,-08:00,-09:00,back,us-canada
+America/Yakutat,,US,United States,2030,2030-03-10T11:00Z,2030-03-10 02:00,2030-03-10 03:00,-09:00,-08:00,forward,us-canada
+America/Yakutat,,US,United States,2030,2030-11-03T10:00Z,2030-11-03 02:00,2030-11-03 01:00,-08:00,-09:00,back,us-canada
+Antarctica/Macquarie,,AU,Australia,2026,2026-04-04T16:00Z,2026-04-05 03:00,2026-04-05 02:00,+11:00,+10:00,back,south-east-australia
+Antarctica/Macquarie,,AU,Australia,2026,2026-10-03T16:00Z,2026-10-04 02:00,2026-10-04 03:00,+10:00,+11:00,forward,south-east-australia
+Antarctica/Macquarie,,AU,Australia,2027,2027-04-03T16:00Z,2027-04-04 03:00,2027-04-04 02:00,+11:00,+10:00,back,south-east-australia
+Antarctica/Macquarie,,AU,Australia,2027,2027-10-02T16:00Z,2027-10-03 02:00,2027-10-03 03:00,+10:00,+11:00,forward,south-east-australia
+Antarctica/Macquarie,,AU,Australia,2028,2028-04-01T16:00Z,2028-04-02 03:00,2028-04-02 02:00,+11:00,+10:00,back,south-east-australia
+Antarctica/Macquarie,,AU,Australia,2028,2028-09-30T16:00Z,2028-10-01 02:00,2028-10-01 03:00,+10:00,+11:00,forward,south-east-australia
+Antarctica/Macquarie,,AU,Australia,2029,2029-03-31T16:00Z,2029-04-01 03:00,2029-04-01 02:00,+11:00,+10:00,back,south-east-australia
+Antarctica/Macquarie,,AU,Australia,2029,2029-10-06T16:00Z,2029-10-07 02:00,2029-10-07 03:00,+10:00,+11:00,forward,south-east-australia
+Antarctica/Macquarie,,AU,Australia,2030,2030-04-06T16:00Z,2030-04-07 03:00,2030-04-07 02:00,+11:00,+10:00,back,south-east-australia
+Antarctica/Macquarie,,AU,Australia,2030,2030-10-05T16:00Z,2030-10-06 02:00,2030-10-06 03:00,+10:00,+11:00,forward,south-east-australia
+Antarctica/McMurdo,,AQ,Antarctica,2026,2026-04-04T14:00Z,2026-04-05 03:00,2026-04-05 02:00,+13:00,+12:00,back,new-zealand
+Antarctica/McMurdo,,AQ,Antarctica,2026,2026-09-26T14:00Z,2026-09-27 02:00,2026-09-27 03:00,+12:00,+13:00,forward,new-zealand
+Antarctica/McMurdo,,AQ,Antarctica,2027,2027-04-03T14:00Z,2027-04-04 03:00,2027-04-04 02:00,+13:00,+12:00,back,new-zealand
+Antarctica/McMurdo,,AQ,Antarctica,2027,2027-09-25T14:00Z,2027-09-26 02:00,2027-09-26 03:00,+12:00,+13:00,forward,new-zealand
+Antarctica/McMurdo,,AQ,Antarctica,2028,2028-04-01T14:00Z,2028-04-02 03:00,2028-04-02 02:00,+13:00,+12:00,back,new-zealand
+Antarctica/McMurdo,,AQ,Antarctica,2028,2028-09-23T14:00Z,2028-09-24 02:00,2028-09-24 03:00,+12:00,+13:00,forward,new-zealand
+Antarctica/McMurdo,,AQ,Antarctica,2029,2029-03-31T14:00Z,2029-04-01 03:00,2029-04-01 02:00,+13:00,+12:00,back,new-zealand
+Antarctica/McMurdo,,AQ,Antarctica,2029,2029-09-29T14:00Z,2029-09-30 02:00,2029-09-30 03:00,+12:00,+13:00,forward,new-zealand
+Antarctica/McMurdo,,AQ,Antarctica,2030,2030-04-06T14:00Z,2030-04-07 03:00,2030-04-07 02:00,+13:00,+12:00,back,new-zealand
+Antarctica/McMurdo,,AQ,Antarctica,2030,2030-09-28T14:00Z,2030-09-29 02:00,2030-09-29 03:00,+12:00,+13:00,forward,new-zealand
+Antarctica/Troll,,AQ,Antarctica,2026,2026-03-29T01:00Z,2026-03-29 01:00,2026-03-29 03:00,+00:00,+02:00,forward,uk-ireland-eu
+Antarctica/Troll,,AQ,Antarctica,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 01:00,+02:00,+00:00,back,uk-ireland-eu
+Antarctica/Troll,,AQ,Antarctica,2027,2027-03-28T01:00Z,2027-03-28 01:00,2027-03-28 03:00,+00:00,+02:00,forward,uk-ireland-eu
+Antarctica/Troll,,AQ,Antarctica,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 01:00,+02:00,+00:00,back,uk-ireland-eu
+Antarctica/Troll,,AQ,Antarctica,2028,2028-03-26T01:00Z,2028-03-26 01:00,2028-03-26 03:00,+00:00,+02:00,forward,uk-ireland-eu
+Antarctica/Troll,,AQ,Antarctica,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 01:00,+02:00,+00:00,back,uk-ireland-eu
+Antarctica/Troll,,AQ,Antarctica,2029,2029-03-25T01:00Z,2029-03-25 01:00,2029-03-25 03:00,+00:00,+02:00,forward,uk-ireland-eu
+Antarctica/Troll,,AQ,Antarctica,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 01:00,+02:00,+00:00,back,uk-ireland-eu
+Antarctica/Troll,,AQ,Antarctica,2030,2030-03-31T01:00Z,2030-03-31 01:00,2030-03-31 03:00,+00:00,+02:00,forward,uk-ireland-eu
+Antarctica/Troll,,AQ,Antarctica,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 01:00,+02:00,+00:00,back,uk-ireland-eu
+Arctic/Longyearbyen,,SJ,Svalbard & Jan Mayen,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Arctic/Longyearbyen,,SJ,Svalbard & Jan Mayen,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Arctic/Longyearbyen,,SJ,Svalbard & Jan Mayen,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Arctic/Longyearbyen,,SJ,Svalbard & Jan Mayen,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Arctic/Longyearbyen,,SJ,Svalbard & Jan Mayen,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Arctic/Longyearbyen,,SJ,Svalbard & Jan Mayen,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Arctic/Longyearbyen,,SJ,Svalbard & Jan Mayen,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Arctic/Longyearbyen,,SJ,Svalbard & Jan Mayen,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Arctic/Longyearbyen,,SJ,Svalbard & Jan Mayen,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Arctic/Longyearbyen,,SJ,Svalbard & Jan Mayen,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Asia/Beirut,,LB,Lebanon,2026,2026-03-28T22:00Z,2026-03-29 00:00,2026-03-29 01:00,+02:00,+03:00,forward,lebanon
+Asia/Beirut,,LB,Lebanon,2026,2026-10-24T21:00Z,2026-10-25 00:00,2026-10-24 23:00,+03:00,+02:00,back,lebanon
+Asia/Beirut,,LB,Lebanon,2027,2027-03-27T22:00Z,2027-03-28 00:00,2027-03-28 01:00,+02:00,+03:00,forward,lebanon
+Asia/Beirut,,LB,Lebanon,2027,2027-10-30T21:00Z,2027-10-31 00:00,2027-10-30 23:00,+03:00,+02:00,back,lebanon
+Asia/Beirut,,LB,Lebanon,2028,2028-03-25T22:00Z,2028-03-26 00:00,2028-03-26 01:00,+02:00,+03:00,forward,lebanon
+Asia/Beirut,,LB,Lebanon,2028,2028-10-28T21:00Z,2028-10-29 00:00,2028-10-28 23:00,+03:00,+02:00,back,lebanon
+Asia/Beirut,,LB,Lebanon,2029,2029-03-24T22:00Z,2029-03-25 00:00,2029-03-25 01:00,+02:00,+03:00,forward,lebanon
+Asia/Beirut,,LB,Lebanon,2029,2029-10-27T21:00Z,2029-10-28 00:00,2029-10-27 23:00,+03:00,+02:00,back,lebanon
+Asia/Beirut,,LB,Lebanon,2030,2030-03-30T22:00Z,2030-03-31 00:00,2030-03-31 01:00,+02:00,+03:00,forward,lebanon
+Asia/Beirut,,LB,Lebanon,2030,2030-10-26T21:00Z,2030-10-27 00:00,2030-10-26 23:00,+03:00,+02:00,back,lebanon
+Asia/Famagusta,,CY,Cyprus,2026,2026-03-29T01:00Z,2026-03-29 03:00,2026-03-29 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Asia/Famagusta,,CY,Cyprus,2026,2026-10-25T01:00Z,2026-10-25 04:00,2026-10-25 03:00,+03:00,+02:00,back,uk-ireland-eu
+Asia/Famagusta,,CY,Cyprus,2027,2027-03-28T01:00Z,2027-03-28 03:00,2027-03-28 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Asia/Famagusta,,CY,Cyprus,2027,2027-10-31T01:00Z,2027-10-31 04:00,2027-10-31 03:00,+03:00,+02:00,back,uk-ireland-eu
+Asia/Famagusta,,CY,Cyprus,2028,2028-03-26T01:00Z,2028-03-26 03:00,2028-03-26 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Asia/Famagusta,,CY,Cyprus,2028,2028-10-29T01:00Z,2028-10-29 04:00,2028-10-29 03:00,+03:00,+02:00,back,uk-ireland-eu
+Asia/Famagusta,,CY,Cyprus,2029,2029-03-25T01:00Z,2029-03-25 03:00,2029-03-25 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Asia/Famagusta,,CY,Cyprus,2029,2029-10-28T01:00Z,2029-10-28 04:00,2029-10-28 03:00,+03:00,+02:00,back,uk-ireland-eu
+Asia/Famagusta,,CY,Cyprus,2030,2030-03-31T01:00Z,2030-03-31 03:00,2030-03-31 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Asia/Famagusta,,CY,Cyprus,2030,2030-10-27T01:00Z,2030-10-27 04:00,2030-10-27 03:00,+03:00,+02:00,back,uk-ireland-eu
+Asia/Gaza,,PS,Palestinian Territories,2026,2026-03-28T00:00Z,2026-03-28 02:00,2026-03-28 03:00,+02:00,+03:00,forward,palestinian-territories
+Asia/Gaza,,PS,Palestinian Territories,2026,2026-10-23T23:00Z,2026-10-24 02:00,2026-10-24 01:00,+03:00,+02:00,back,palestinian-territories
+Asia/Gaza,,PS,Palestinian Territories,2027,2027-03-27T00:00Z,2027-03-27 02:00,2027-03-27 03:00,+02:00,+03:00,forward,palestinian-territories
+Asia/Gaza,,PS,Palestinian Territories,2027,2027-10-29T23:00Z,2027-10-30 02:00,2027-10-30 01:00,+03:00,+02:00,back,palestinian-territories
+Asia/Gaza,,PS,Palestinian Territories,2028,2028-03-25T00:00Z,2028-03-25 02:00,2028-03-25 03:00,+02:00,+03:00,forward,palestinian-territories
+Asia/Gaza,,PS,Palestinian Territories,2028,2028-10-27T23:00Z,2028-10-28 02:00,2028-10-28 01:00,+03:00,+02:00,back,palestinian-territories
+Asia/Gaza,,PS,Palestinian Territories,2029,2029-03-24T00:00Z,2029-03-24 02:00,2029-03-24 03:00,+02:00,+03:00,forward,palestinian-territories
+Asia/Gaza,,PS,Palestinian Territories,2029,2029-10-26T23:00Z,2029-10-27 02:00,2029-10-27 01:00,+03:00,+02:00,back,palestinian-territories
+Asia/Gaza,,PS,Palestinian Territories,2030,2030-03-30T00:00Z,2030-03-30 02:00,2030-03-30 03:00,+02:00,+03:00,forward,palestinian-territories
+Asia/Gaza,,PS,Palestinian Territories,2030,2030-10-25T23:00Z,2030-10-26 02:00,2030-10-26 01:00,+03:00,+02:00,back,palestinian-territories
+Asia/Hebron,,PS,Palestinian Territories,2026,2026-03-28T00:00Z,2026-03-28 02:00,2026-03-28 03:00,+02:00,+03:00,forward,palestinian-territories
+Asia/Hebron,,PS,Palestinian Territories,2026,2026-10-23T23:00Z,2026-10-24 02:00,2026-10-24 01:00,+03:00,+02:00,back,palestinian-territories
+Asia/Hebron,,PS,Palestinian Territories,2027,2027-03-27T00:00Z,2027-03-27 02:00,2027-03-27 03:00,+02:00,+03:00,forward,palestinian-territories
+Asia/Hebron,,PS,Palestinian Territories,2027,2027-10-29T23:00Z,2027-10-30 02:00,2027-10-30 01:00,+03:00,+02:00,back,palestinian-territories
+Asia/Hebron,,PS,Palestinian Territories,2028,2028-03-25T00:00Z,2028-03-25 02:00,2028-03-25 03:00,+02:00,+03:00,forward,palestinian-territories
+Asia/Hebron,,PS,Palestinian Territories,2028,2028-10-27T23:00Z,2028-10-28 02:00,2028-10-28 01:00,+03:00,+02:00,back,palestinian-territories
+Asia/Hebron,,PS,Palestinian Territories,2029,2029-03-24T00:00Z,2029-03-24 02:00,2029-03-24 03:00,+02:00,+03:00,forward,palestinian-territories
+Asia/Hebron,,PS,Palestinian Territories,2029,2029-10-26T23:00Z,2029-10-27 02:00,2029-10-27 01:00,+03:00,+02:00,back,palestinian-territories
+Asia/Hebron,,PS,Palestinian Territories,2030,2030-03-30T00:00Z,2030-03-30 02:00,2030-03-30 03:00,+02:00,+03:00,forward,palestinian-territories
+Asia/Hebron,,PS,Palestinian Territories,2030,2030-10-25T23:00Z,2030-10-26 02:00,2030-10-26 01:00,+03:00,+02:00,back,palestinian-territories
+Asia/Jerusalem,,IL,Israel,2026,2026-03-27T00:00Z,2026-03-27 02:00,2026-03-27 03:00,+02:00,+03:00,forward,israel
+Asia/Jerusalem,,IL,Israel,2026,2026-10-24T23:00Z,2026-10-25 02:00,2026-10-25 01:00,+03:00,+02:00,back,israel
+Asia/Jerusalem,,IL,Israel,2027,2027-03-26T00:00Z,2027-03-26 02:00,2027-03-26 03:00,+02:00,+03:00,forward,israel
+Asia/Jerusalem,,IL,Israel,2027,2027-10-30T23:00Z,2027-10-31 02:00,2027-10-31 01:00,+03:00,+02:00,back,israel
+Asia/Jerusalem,,IL,Israel,2028,2028-03-24T00:00Z,2028-03-24 02:00,2028-03-24 03:00,+02:00,+03:00,forward,israel
+Asia/Jerusalem,,IL,Israel,2028,2028-10-28T23:00Z,2028-10-29 02:00,2028-10-29 01:00,+03:00,+02:00,back,israel
+Asia/Jerusalem,,IL,Israel,2029,2029-03-23T00:00Z,2029-03-23 02:00,2029-03-23 03:00,+02:00,+03:00,forward,israel
+Asia/Jerusalem,,IL,Israel,2029,2029-10-27T23:00Z,2029-10-28 02:00,2029-10-28 01:00,+03:00,+02:00,back,israel
+Asia/Jerusalem,,IL,Israel,2030,2030-03-29T00:00Z,2030-03-29 02:00,2030-03-29 03:00,+02:00,+03:00,forward,israel
+Asia/Jerusalem,,IL,Israel,2030,2030-10-26T23:00Z,2030-10-27 02:00,2030-10-27 01:00,+03:00,+02:00,back,israel
+Asia/Nicosia,,CY,Cyprus,2026,2026-03-29T01:00Z,2026-03-29 03:00,2026-03-29 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Asia/Nicosia,,CY,Cyprus,2026,2026-10-25T01:00Z,2026-10-25 04:00,2026-10-25 03:00,+03:00,+02:00,back,uk-ireland-eu
+Asia/Nicosia,,CY,Cyprus,2027,2027-03-28T01:00Z,2027-03-28 03:00,2027-03-28 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Asia/Nicosia,,CY,Cyprus,2027,2027-10-31T01:00Z,2027-10-31 04:00,2027-10-31 03:00,+03:00,+02:00,back,uk-ireland-eu
+Asia/Nicosia,,CY,Cyprus,2028,2028-03-26T01:00Z,2028-03-26 03:00,2028-03-26 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Asia/Nicosia,,CY,Cyprus,2028,2028-10-29T01:00Z,2028-10-29 04:00,2028-10-29 03:00,+03:00,+02:00,back,uk-ireland-eu
+Asia/Nicosia,,CY,Cyprus,2029,2029-03-25T01:00Z,2029-03-25 03:00,2029-03-25 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Asia/Nicosia,,CY,Cyprus,2029,2029-10-28T01:00Z,2029-10-28 04:00,2029-10-28 03:00,+03:00,+02:00,back,uk-ireland-eu
+Asia/Nicosia,,CY,Cyprus,2030,2030-03-31T01:00Z,2030-03-31 03:00,2030-03-31 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Asia/Nicosia,,CY,Cyprus,2030,2030-10-27T01:00Z,2030-10-27 04:00,2030-10-27 03:00,+03:00,+02:00,back,uk-ireland-eu
+Atlantic/Azores,,PT,Portugal,2026,2026-03-29T01:00Z,2026-03-29 00:00,2026-03-29 01:00,-01:00,+00:00,forward,uk-ireland-eu
+Atlantic/Azores,,PT,Portugal,2026,2026-10-25T01:00Z,2026-10-25 01:00,2026-10-25 00:00,+00:00,-01:00,back,uk-ireland-eu
+Atlantic/Azores,,PT,Portugal,2027,2027-03-28T01:00Z,2027-03-28 00:00,2027-03-28 01:00,-01:00,+00:00,forward,uk-ireland-eu
+Atlantic/Azores,,PT,Portugal,2027,2027-10-31T01:00Z,2027-10-31 01:00,2027-10-31 00:00,+00:00,-01:00,back,uk-ireland-eu
+Atlantic/Azores,,PT,Portugal,2028,2028-03-26T01:00Z,2028-03-26 00:00,2028-03-26 01:00,-01:00,+00:00,forward,uk-ireland-eu
+Atlantic/Azores,,PT,Portugal,2028,2028-10-29T01:00Z,2028-10-29 01:00,2028-10-29 00:00,+00:00,-01:00,back,uk-ireland-eu
+Atlantic/Azores,,PT,Portugal,2029,2029-03-25T01:00Z,2029-03-25 00:00,2029-03-25 01:00,-01:00,+00:00,forward,uk-ireland-eu
+Atlantic/Azores,,PT,Portugal,2029,2029-10-28T01:00Z,2029-10-28 01:00,2029-10-28 00:00,+00:00,-01:00,back,uk-ireland-eu
+Atlantic/Azores,,PT,Portugal,2030,2030-03-31T01:00Z,2030-03-31 00:00,2030-03-31 01:00,-01:00,+00:00,forward,uk-ireland-eu
+Atlantic/Azores,,PT,Portugal,2030,2030-10-27T01:00Z,2030-10-27 01:00,2030-10-27 00:00,+00:00,-01:00,back,uk-ireland-eu
+Atlantic/Bermuda,,BM,Bermuda,2026,2026-03-08T06:00Z,2026-03-08 02:00,2026-03-08 03:00,-04:00,-03:00,forward,us-canada
+Atlantic/Bermuda,,BM,Bermuda,2026,2026-11-01T05:00Z,2026-11-01 02:00,2026-11-01 01:00,-03:00,-04:00,back,us-canada
+Atlantic/Bermuda,,BM,Bermuda,2027,2027-03-14T06:00Z,2027-03-14 02:00,2027-03-14 03:00,-04:00,-03:00,forward,us-canada
+Atlantic/Bermuda,,BM,Bermuda,2027,2027-11-07T05:00Z,2027-11-07 02:00,2027-11-07 01:00,-03:00,-04:00,back,us-canada
+Atlantic/Bermuda,,BM,Bermuda,2028,2028-03-12T06:00Z,2028-03-12 02:00,2028-03-12 03:00,-04:00,-03:00,forward,us-canada
+Atlantic/Bermuda,,BM,Bermuda,2028,2028-11-05T05:00Z,2028-11-05 02:00,2028-11-05 01:00,-03:00,-04:00,back,us-canada
+Atlantic/Bermuda,,BM,Bermuda,2029,2029-03-11T06:00Z,2029-03-11 02:00,2029-03-11 03:00,-04:00,-03:00,forward,us-canada
+Atlantic/Bermuda,,BM,Bermuda,2029,2029-11-04T05:00Z,2029-11-04 02:00,2029-11-04 01:00,-03:00,-04:00,back,us-canada
+Atlantic/Bermuda,,BM,Bermuda,2030,2030-03-10T06:00Z,2030-03-10 02:00,2030-03-10 03:00,-04:00,-03:00,forward,us-canada
+Atlantic/Bermuda,,BM,Bermuda,2030,2030-11-03T05:00Z,2030-11-03 02:00,2030-11-03 01:00,-03:00,-04:00,back,us-canada
+Atlantic/Canary,,ES,Spain,2026,2026-03-29T01:00Z,2026-03-29 01:00,2026-03-29 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Canary,,ES,Spain,2026,2026-10-25T01:00Z,2026-10-25 02:00,2026-10-25 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Canary,,ES,Spain,2027,2027-03-28T01:00Z,2027-03-28 01:00,2027-03-28 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Canary,,ES,Spain,2027,2027-10-31T01:00Z,2027-10-31 02:00,2027-10-31 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Canary,,ES,Spain,2028,2028-03-26T01:00Z,2028-03-26 01:00,2028-03-26 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Canary,,ES,Spain,2028,2028-10-29T01:00Z,2028-10-29 02:00,2028-10-29 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Canary,,ES,Spain,2029,2029-03-25T01:00Z,2029-03-25 01:00,2029-03-25 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Canary,,ES,Spain,2029,2029-10-28T01:00Z,2029-10-28 02:00,2029-10-28 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Canary,,ES,Spain,2030,2030-03-31T01:00Z,2030-03-31 01:00,2030-03-31 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Canary,,ES,Spain,2030,2030-10-27T01:00Z,2030-10-27 02:00,2030-10-27 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Faroe,Atlantic/Faeroe,FO,Faroe Islands,2026,2026-03-29T01:00Z,2026-03-29 01:00,2026-03-29 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Faroe,Atlantic/Faeroe,FO,Faroe Islands,2026,2026-10-25T01:00Z,2026-10-25 02:00,2026-10-25 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Faroe,Atlantic/Faeroe,FO,Faroe Islands,2027,2027-03-28T01:00Z,2027-03-28 01:00,2027-03-28 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Faroe,Atlantic/Faeroe,FO,Faroe Islands,2027,2027-10-31T01:00Z,2027-10-31 02:00,2027-10-31 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Faroe,Atlantic/Faeroe,FO,Faroe Islands,2028,2028-03-26T01:00Z,2028-03-26 01:00,2028-03-26 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Faroe,Atlantic/Faeroe,FO,Faroe Islands,2028,2028-10-29T01:00Z,2028-10-29 02:00,2028-10-29 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Faroe,Atlantic/Faeroe,FO,Faroe Islands,2029,2029-03-25T01:00Z,2029-03-25 01:00,2029-03-25 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Faroe,Atlantic/Faeroe,FO,Faroe Islands,2029,2029-10-28T01:00Z,2029-10-28 02:00,2029-10-28 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Faroe,Atlantic/Faeroe,FO,Faroe Islands,2030,2030-03-31T01:00Z,2030-03-31 01:00,2030-03-31 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Faroe,Atlantic/Faeroe,FO,Faroe Islands,2030,2030-10-27T01:00Z,2030-10-27 02:00,2030-10-27 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Madeira,,PT,Portugal,2026,2026-03-29T01:00Z,2026-03-29 01:00,2026-03-29 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Madeira,,PT,Portugal,2026,2026-10-25T01:00Z,2026-10-25 02:00,2026-10-25 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Madeira,,PT,Portugal,2027,2027-03-28T01:00Z,2027-03-28 01:00,2027-03-28 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Madeira,,PT,Portugal,2027,2027-10-31T01:00Z,2027-10-31 02:00,2027-10-31 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Madeira,,PT,Portugal,2028,2028-03-26T01:00Z,2028-03-26 01:00,2028-03-26 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Madeira,,PT,Portugal,2028,2028-10-29T01:00Z,2028-10-29 02:00,2028-10-29 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Madeira,,PT,Portugal,2029,2029-03-25T01:00Z,2029-03-25 01:00,2029-03-25 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Madeira,,PT,Portugal,2029,2029-10-28T01:00Z,2029-10-28 02:00,2029-10-28 01:00,+01:00,+00:00,back,uk-ireland-eu
+Atlantic/Madeira,,PT,Portugal,2030,2030-03-31T01:00Z,2030-03-31 01:00,2030-03-31 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Atlantic/Madeira,,PT,Portugal,2030,2030-10-27T01:00Z,2030-10-27 02:00,2030-10-27 01:00,+01:00,+00:00,back,uk-ireland-eu
+Australia/Adelaide,,AU,Australia,2026,2026-04-04T16:30Z,2026-04-05 03:00,2026-04-05 02:00,+10:30,+09:30,back,south-australia
+Australia/Adelaide,,AU,Australia,2026,2026-10-03T16:30Z,2026-10-04 02:00,2026-10-04 03:00,+09:30,+10:30,forward,south-australia
+Australia/Adelaide,,AU,Australia,2027,2027-04-03T16:30Z,2027-04-04 03:00,2027-04-04 02:00,+10:30,+09:30,back,south-australia
+Australia/Adelaide,,AU,Australia,2027,2027-10-02T16:30Z,2027-10-03 02:00,2027-10-03 03:00,+09:30,+10:30,forward,south-australia
+Australia/Adelaide,,AU,Australia,2028,2028-04-01T16:30Z,2028-04-02 03:00,2028-04-02 02:00,+10:30,+09:30,back,south-australia
+Australia/Adelaide,,AU,Australia,2028,2028-09-30T16:30Z,2028-10-01 02:00,2028-10-01 03:00,+09:30,+10:30,forward,south-australia
+Australia/Adelaide,,AU,Australia,2029,2029-03-31T16:30Z,2029-04-01 03:00,2029-04-01 02:00,+10:30,+09:30,back,south-australia
+Australia/Adelaide,,AU,Australia,2029,2029-10-06T16:30Z,2029-10-07 02:00,2029-10-07 03:00,+09:30,+10:30,forward,south-australia
+Australia/Adelaide,,AU,Australia,2030,2030-04-06T16:30Z,2030-04-07 03:00,2030-04-07 02:00,+10:30,+09:30,back,south-australia
+Australia/Adelaide,,AU,Australia,2030,2030-10-05T16:30Z,2030-10-06 02:00,2030-10-06 03:00,+09:30,+10:30,forward,south-australia
+Australia/Broken_Hill,,AU,Australia,2026,2026-04-04T16:30Z,2026-04-05 03:00,2026-04-05 02:00,+10:30,+09:30,back,south-australia
+Australia/Broken_Hill,,AU,Australia,2026,2026-10-03T16:30Z,2026-10-04 02:00,2026-10-04 03:00,+09:30,+10:30,forward,south-australia
+Australia/Broken_Hill,,AU,Australia,2027,2027-04-03T16:30Z,2027-04-04 03:00,2027-04-04 02:00,+10:30,+09:30,back,south-australia
+Australia/Broken_Hill,,AU,Australia,2027,2027-10-02T16:30Z,2027-10-03 02:00,2027-10-03 03:00,+09:30,+10:30,forward,south-australia
+Australia/Broken_Hill,,AU,Australia,2028,2028-04-01T16:30Z,2028-04-02 03:00,2028-04-02 02:00,+10:30,+09:30,back,south-australia
+Australia/Broken_Hill,,AU,Australia,2028,2028-09-30T16:30Z,2028-10-01 02:00,2028-10-01 03:00,+09:30,+10:30,forward,south-australia
+Australia/Broken_Hill,,AU,Australia,2029,2029-03-31T16:30Z,2029-04-01 03:00,2029-04-01 02:00,+10:30,+09:30,back,south-australia
+Australia/Broken_Hill,,AU,Australia,2029,2029-10-06T16:30Z,2029-10-07 02:00,2029-10-07 03:00,+09:30,+10:30,forward,south-australia
+Australia/Broken_Hill,,AU,Australia,2030,2030-04-06T16:30Z,2030-04-07 03:00,2030-04-07 02:00,+10:30,+09:30,back,south-australia
+Australia/Broken_Hill,,AU,Australia,2030,2030-10-05T16:30Z,2030-10-06 02:00,2030-10-06 03:00,+09:30,+10:30,forward,south-australia
+Australia/Hobart,,AU,Australia,2026,2026-04-04T16:00Z,2026-04-05 03:00,2026-04-05 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Hobart,,AU,Australia,2026,2026-10-03T16:00Z,2026-10-04 02:00,2026-10-04 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Hobart,,AU,Australia,2027,2027-04-03T16:00Z,2027-04-04 03:00,2027-04-04 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Hobart,,AU,Australia,2027,2027-10-02T16:00Z,2027-10-03 02:00,2027-10-03 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Hobart,,AU,Australia,2028,2028-04-01T16:00Z,2028-04-02 03:00,2028-04-02 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Hobart,,AU,Australia,2028,2028-09-30T16:00Z,2028-10-01 02:00,2028-10-01 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Hobart,,AU,Australia,2029,2029-03-31T16:00Z,2029-04-01 03:00,2029-04-01 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Hobart,,AU,Australia,2029,2029-10-06T16:00Z,2029-10-07 02:00,2029-10-07 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Hobart,,AU,Australia,2030,2030-04-06T16:00Z,2030-04-07 03:00,2030-04-07 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Hobart,,AU,Australia,2030,2030-10-05T16:00Z,2030-10-06 02:00,2030-10-06 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Lord_Howe,,AU,Australia,2026,2026-04-04T15:00Z,2026-04-05 02:00,2026-04-05 01:30,+11:00,+10:30,back,lord-howe-island
+Australia/Lord_Howe,,AU,Australia,2026,2026-10-03T15:30Z,2026-10-04 02:00,2026-10-04 02:30,+10:30,+11:00,forward,lord-howe-island
+Australia/Lord_Howe,,AU,Australia,2027,2027-04-03T15:00Z,2027-04-04 02:00,2027-04-04 01:30,+11:00,+10:30,back,lord-howe-island
+Australia/Lord_Howe,,AU,Australia,2027,2027-10-02T15:30Z,2027-10-03 02:00,2027-10-03 02:30,+10:30,+11:00,forward,lord-howe-island
+Australia/Lord_Howe,,AU,Australia,2028,2028-04-01T15:00Z,2028-04-02 02:00,2028-04-02 01:30,+11:00,+10:30,back,lord-howe-island
+Australia/Lord_Howe,,AU,Australia,2028,2028-09-30T15:30Z,2028-10-01 02:00,2028-10-01 02:30,+10:30,+11:00,forward,lord-howe-island
+Australia/Lord_Howe,,AU,Australia,2029,2029-03-31T15:00Z,2029-04-01 02:00,2029-04-01 01:30,+11:00,+10:30,back,lord-howe-island
+Australia/Lord_Howe,,AU,Australia,2029,2029-10-06T15:30Z,2029-10-07 02:00,2029-10-07 02:30,+10:30,+11:00,forward,lord-howe-island
+Australia/Lord_Howe,,AU,Australia,2030,2030-04-06T15:00Z,2030-04-07 02:00,2030-04-07 01:30,+11:00,+10:30,back,lord-howe-island
+Australia/Lord_Howe,,AU,Australia,2030,2030-10-05T15:30Z,2030-10-06 02:00,2030-10-06 02:30,+10:30,+11:00,forward,lord-howe-island
+Australia/Melbourne,,AU,Australia,2026,2026-04-04T16:00Z,2026-04-05 03:00,2026-04-05 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Melbourne,,AU,Australia,2026,2026-10-03T16:00Z,2026-10-04 02:00,2026-10-04 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Melbourne,,AU,Australia,2027,2027-04-03T16:00Z,2027-04-04 03:00,2027-04-04 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Melbourne,,AU,Australia,2027,2027-10-02T16:00Z,2027-10-03 02:00,2027-10-03 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Melbourne,,AU,Australia,2028,2028-04-01T16:00Z,2028-04-02 03:00,2028-04-02 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Melbourne,,AU,Australia,2028,2028-09-30T16:00Z,2028-10-01 02:00,2028-10-01 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Melbourne,,AU,Australia,2029,2029-03-31T16:00Z,2029-04-01 03:00,2029-04-01 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Melbourne,,AU,Australia,2029,2029-10-06T16:00Z,2029-10-07 02:00,2029-10-07 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Melbourne,,AU,Australia,2030,2030-04-06T16:00Z,2030-04-07 03:00,2030-04-07 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Melbourne,,AU,Australia,2030,2030-10-05T16:00Z,2030-10-06 02:00,2030-10-06 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Sydney,,AU,Australia,2026,2026-04-04T16:00Z,2026-04-05 03:00,2026-04-05 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Sydney,,AU,Australia,2026,2026-10-03T16:00Z,2026-10-04 02:00,2026-10-04 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Sydney,,AU,Australia,2027,2027-04-03T16:00Z,2027-04-04 03:00,2027-04-04 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Sydney,,AU,Australia,2027,2027-10-02T16:00Z,2027-10-03 02:00,2027-10-03 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Sydney,,AU,Australia,2028,2028-04-01T16:00Z,2028-04-02 03:00,2028-04-02 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Sydney,,AU,Australia,2028,2028-09-30T16:00Z,2028-10-01 02:00,2028-10-01 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Sydney,,AU,Australia,2029,2029-03-31T16:00Z,2029-04-01 03:00,2029-04-01 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Sydney,,AU,Australia,2029,2029-10-06T16:00Z,2029-10-07 02:00,2029-10-07 03:00,+10:00,+11:00,forward,south-east-australia
+Australia/Sydney,,AU,Australia,2030,2030-04-06T16:00Z,2030-04-07 03:00,2030-04-07 02:00,+11:00,+10:00,back,south-east-australia
+Australia/Sydney,,AU,Australia,2030,2030-10-05T16:00Z,2030-10-06 02:00,2030-10-06 03:00,+10:00,+11:00,forward,south-east-australia
+Europe/Amsterdam,,NL,Netherlands,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Amsterdam,,NL,Netherlands,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Amsterdam,,NL,Netherlands,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Amsterdam,,NL,Netherlands,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Amsterdam,,NL,Netherlands,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Amsterdam,,NL,Netherlands,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Amsterdam,,NL,Netherlands,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Amsterdam,,NL,Netherlands,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Amsterdam,,NL,Netherlands,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Amsterdam,,NL,Netherlands,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Andorra,,AD,Andorra,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Andorra,,AD,Andorra,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Andorra,,AD,Andorra,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Andorra,,AD,Andorra,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Andorra,,AD,Andorra,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Andorra,,AD,Andorra,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Andorra,,AD,Andorra,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Andorra,,AD,Andorra,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Andorra,,AD,Andorra,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Andorra,,AD,Andorra,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Athens,,GR,Greece,2026,2026-03-29T01:00Z,2026-03-29 03:00,2026-03-29 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Athens,,GR,Greece,2026,2026-10-25T01:00Z,2026-10-25 04:00,2026-10-25 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Athens,,GR,Greece,2027,2027-03-28T01:00Z,2027-03-28 03:00,2027-03-28 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Athens,,GR,Greece,2027,2027-10-31T01:00Z,2027-10-31 04:00,2027-10-31 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Athens,,GR,Greece,2028,2028-03-26T01:00Z,2028-03-26 03:00,2028-03-26 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Athens,,GR,Greece,2028,2028-10-29T01:00Z,2028-10-29 04:00,2028-10-29 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Athens,,GR,Greece,2029,2029-03-25T01:00Z,2029-03-25 03:00,2029-03-25 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Athens,,GR,Greece,2029,2029-10-28T01:00Z,2029-10-28 04:00,2029-10-28 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Athens,,GR,Greece,2030,2030-03-31T01:00Z,2030-03-31 03:00,2030-03-31 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Athens,,GR,Greece,2030,2030-10-27T01:00Z,2030-10-27 04:00,2030-10-27 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Belgrade,,RS,Serbia,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Belgrade,,RS,Serbia,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Belgrade,,RS,Serbia,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Belgrade,,RS,Serbia,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Belgrade,,RS,Serbia,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Belgrade,,RS,Serbia,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Belgrade,,RS,Serbia,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Belgrade,,RS,Serbia,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Belgrade,,RS,Serbia,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Belgrade,,RS,Serbia,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Berlin,,DE,Germany,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Berlin,,DE,Germany,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Berlin,,DE,Germany,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Berlin,,DE,Germany,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Berlin,,DE,Germany,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Berlin,,DE,Germany,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Berlin,,DE,Germany,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Berlin,,DE,Germany,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Berlin,,DE,Germany,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Berlin,,DE,Germany,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Bratislava,,SK,Slovakia,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Bratislava,,SK,Slovakia,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Bratislava,,SK,Slovakia,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Bratislava,,SK,Slovakia,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Bratislava,,SK,Slovakia,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Bratislava,,SK,Slovakia,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Bratislava,,SK,Slovakia,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Bratislava,,SK,Slovakia,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Bratislava,,SK,Slovakia,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Bratislava,,SK,Slovakia,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Brussels,,BE,Belgium,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Brussels,,BE,Belgium,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Brussels,,BE,Belgium,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Brussels,,BE,Belgium,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Brussels,,BE,Belgium,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Brussels,,BE,Belgium,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Brussels,,BE,Belgium,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Brussels,,BE,Belgium,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Brussels,,BE,Belgium,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Brussels,,BE,Belgium,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Bucharest,,RO,Romania,2026,2026-03-29T01:00Z,2026-03-29 03:00,2026-03-29 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Bucharest,,RO,Romania,2026,2026-10-25T01:00Z,2026-10-25 04:00,2026-10-25 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Bucharest,,RO,Romania,2027,2027-03-28T01:00Z,2027-03-28 03:00,2027-03-28 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Bucharest,,RO,Romania,2027,2027-10-31T01:00Z,2027-10-31 04:00,2027-10-31 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Bucharest,,RO,Romania,2028,2028-03-26T01:00Z,2028-03-26 03:00,2028-03-26 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Bucharest,,RO,Romania,2028,2028-10-29T01:00Z,2028-10-29 04:00,2028-10-29 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Bucharest,,RO,Romania,2029,2029-03-25T01:00Z,2029-03-25 03:00,2029-03-25 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Bucharest,,RO,Romania,2029,2029-10-28T01:00Z,2029-10-28 04:00,2029-10-28 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Bucharest,,RO,Romania,2030,2030-03-31T01:00Z,2030-03-31 03:00,2030-03-31 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Bucharest,,RO,Romania,2030,2030-10-27T01:00Z,2030-10-27 04:00,2030-10-27 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Budapest,,HU,Hungary,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Budapest,,HU,Hungary,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Budapest,,HU,Hungary,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Budapest,,HU,Hungary,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Budapest,,HU,Hungary,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Budapest,,HU,Hungary,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Budapest,,HU,Hungary,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Budapest,,HU,Hungary,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Budapest,,HU,Hungary,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Budapest,,HU,Hungary,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Busingen,,DE,Germany,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Busingen,,DE,Germany,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Busingen,,DE,Germany,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Busingen,,DE,Germany,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Busingen,,DE,Germany,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Busingen,,DE,Germany,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Busingen,,DE,Germany,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Busingen,,DE,Germany,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Busingen,,DE,Germany,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Busingen,,DE,Germany,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Chisinau,,MD,Moldova,2026,2026-03-29T00:00Z,2026-03-29 02:00,2026-03-29 03:00,+02:00,+03:00,forward,moldova
+Europe/Chisinau,,MD,Moldova,2026,2026-10-25T00:00Z,2026-10-25 03:00,2026-10-25 02:00,+03:00,+02:00,back,moldova
+Europe/Chisinau,,MD,Moldova,2027,2027-03-28T00:00Z,2027-03-28 02:00,2027-03-28 03:00,+02:00,+03:00,forward,moldova
+Europe/Chisinau,,MD,Moldova,2027,2027-10-31T00:00Z,2027-10-31 03:00,2027-10-31 02:00,+03:00,+02:00,back,moldova
+Europe/Chisinau,,MD,Moldova,2028,2028-03-26T00:00Z,2028-03-26 02:00,2028-03-26 03:00,+02:00,+03:00,forward,moldova
+Europe/Chisinau,,MD,Moldova,2028,2028-10-29T00:00Z,2028-10-29 03:00,2028-10-29 02:00,+03:00,+02:00,back,moldova
+Europe/Chisinau,,MD,Moldova,2029,2029-03-25T00:00Z,2029-03-25 02:00,2029-03-25 03:00,+02:00,+03:00,forward,moldova
+Europe/Chisinau,,MD,Moldova,2029,2029-10-28T00:00Z,2029-10-28 03:00,2029-10-28 02:00,+03:00,+02:00,back,moldova
+Europe/Chisinau,,MD,Moldova,2030,2030-03-31T00:00Z,2030-03-31 02:00,2030-03-31 03:00,+02:00,+03:00,forward,moldova
+Europe/Chisinau,,MD,Moldova,2030,2030-10-27T00:00Z,2030-10-27 03:00,2030-10-27 02:00,+03:00,+02:00,back,moldova
+Europe/Copenhagen,,DK,Denmark,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Copenhagen,,DK,Denmark,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Copenhagen,,DK,Denmark,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Copenhagen,,DK,Denmark,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Copenhagen,,DK,Denmark,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Copenhagen,,DK,Denmark,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Copenhagen,,DK,Denmark,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Copenhagen,,DK,Denmark,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Copenhagen,,DK,Denmark,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Copenhagen,,DK,Denmark,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Dublin,,IE,Ireland,2026,2026-03-29T01:00Z,2026-03-29 01:00,2026-03-29 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Dublin,,IE,Ireland,2026,2026-10-25T01:00Z,2026-10-25 02:00,2026-10-25 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Dublin,,IE,Ireland,2027,2027-03-28T01:00Z,2027-03-28 01:00,2027-03-28 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Dublin,,IE,Ireland,2027,2027-10-31T01:00Z,2027-10-31 02:00,2027-10-31 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Dublin,,IE,Ireland,2028,2028-03-26T01:00Z,2028-03-26 01:00,2028-03-26 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Dublin,,IE,Ireland,2028,2028-10-29T01:00Z,2028-10-29 02:00,2028-10-29 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Dublin,,IE,Ireland,2029,2029-03-25T01:00Z,2029-03-25 01:00,2029-03-25 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Dublin,,IE,Ireland,2029,2029-10-28T01:00Z,2029-10-28 02:00,2029-10-28 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Dublin,,IE,Ireland,2030,2030-03-31T01:00Z,2030-03-31 01:00,2030-03-31 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Dublin,,IE,Ireland,2030,2030-10-27T01:00Z,2030-10-27 02:00,2030-10-27 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Gibraltar,,GI,Gibraltar,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Gibraltar,,GI,Gibraltar,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Gibraltar,,GI,Gibraltar,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Gibraltar,,GI,Gibraltar,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Gibraltar,,GI,Gibraltar,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Gibraltar,,GI,Gibraltar,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Gibraltar,,GI,Gibraltar,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Gibraltar,,GI,Gibraltar,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Gibraltar,,GI,Gibraltar,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Gibraltar,,GI,Gibraltar,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Guernsey,,GG,Guernsey,2026,2026-03-29T01:00Z,2026-03-29 01:00,2026-03-29 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Guernsey,,GG,Guernsey,2026,2026-10-25T01:00Z,2026-10-25 02:00,2026-10-25 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Guernsey,,GG,Guernsey,2027,2027-03-28T01:00Z,2027-03-28 01:00,2027-03-28 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Guernsey,,GG,Guernsey,2027,2027-10-31T01:00Z,2027-10-31 02:00,2027-10-31 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Guernsey,,GG,Guernsey,2028,2028-03-26T01:00Z,2028-03-26 01:00,2028-03-26 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Guernsey,,GG,Guernsey,2028,2028-10-29T01:00Z,2028-10-29 02:00,2028-10-29 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Guernsey,,GG,Guernsey,2029,2029-03-25T01:00Z,2029-03-25 01:00,2029-03-25 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Guernsey,,GG,Guernsey,2029,2029-10-28T01:00Z,2029-10-28 02:00,2029-10-28 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Guernsey,,GG,Guernsey,2030,2030-03-31T01:00Z,2030-03-31 01:00,2030-03-31 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Guernsey,,GG,Guernsey,2030,2030-10-27T01:00Z,2030-10-27 02:00,2030-10-27 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Helsinki,,FI,Finland,2026,2026-03-29T01:00Z,2026-03-29 03:00,2026-03-29 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Helsinki,,FI,Finland,2026,2026-10-25T01:00Z,2026-10-25 04:00,2026-10-25 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Helsinki,,FI,Finland,2027,2027-03-28T01:00Z,2027-03-28 03:00,2027-03-28 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Helsinki,,FI,Finland,2027,2027-10-31T01:00Z,2027-10-31 04:00,2027-10-31 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Helsinki,,FI,Finland,2028,2028-03-26T01:00Z,2028-03-26 03:00,2028-03-26 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Helsinki,,FI,Finland,2028,2028-10-29T01:00Z,2028-10-29 04:00,2028-10-29 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Helsinki,,FI,Finland,2029,2029-03-25T01:00Z,2029-03-25 03:00,2029-03-25 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Helsinki,,FI,Finland,2029,2029-10-28T01:00Z,2029-10-28 04:00,2029-10-28 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Helsinki,,FI,Finland,2030,2030-03-31T01:00Z,2030-03-31 03:00,2030-03-31 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Helsinki,,FI,Finland,2030,2030-10-27T01:00Z,2030-10-27 04:00,2030-10-27 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Isle_of_Man,,IM,Isle of Man,2026,2026-03-29T01:00Z,2026-03-29 01:00,2026-03-29 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Isle_of_Man,,IM,Isle of Man,2026,2026-10-25T01:00Z,2026-10-25 02:00,2026-10-25 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Isle_of_Man,,IM,Isle of Man,2027,2027-03-28T01:00Z,2027-03-28 01:00,2027-03-28 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Isle_of_Man,,IM,Isle of Man,2027,2027-10-31T01:00Z,2027-10-31 02:00,2027-10-31 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Isle_of_Man,,IM,Isle of Man,2028,2028-03-26T01:00Z,2028-03-26 01:00,2028-03-26 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Isle_of_Man,,IM,Isle of Man,2028,2028-10-29T01:00Z,2028-10-29 02:00,2028-10-29 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Isle_of_Man,,IM,Isle of Man,2029,2029-03-25T01:00Z,2029-03-25 01:00,2029-03-25 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Isle_of_Man,,IM,Isle of Man,2029,2029-10-28T01:00Z,2029-10-28 02:00,2029-10-28 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Isle_of_Man,,IM,Isle of Man,2030,2030-03-31T01:00Z,2030-03-31 01:00,2030-03-31 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Isle_of_Man,,IM,Isle of Man,2030,2030-10-27T01:00Z,2030-10-27 02:00,2030-10-27 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Jersey,,JE,Jersey,2026,2026-03-29T01:00Z,2026-03-29 01:00,2026-03-29 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Jersey,,JE,Jersey,2026,2026-10-25T01:00Z,2026-10-25 02:00,2026-10-25 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Jersey,,JE,Jersey,2027,2027-03-28T01:00Z,2027-03-28 01:00,2027-03-28 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Jersey,,JE,Jersey,2027,2027-10-31T01:00Z,2027-10-31 02:00,2027-10-31 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Jersey,,JE,Jersey,2028,2028-03-26T01:00Z,2028-03-26 01:00,2028-03-26 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Jersey,,JE,Jersey,2028,2028-10-29T01:00Z,2028-10-29 02:00,2028-10-29 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Jersey,,JE,Jersey,2029,2029-03-25T01:00Z,2029-03-25 01:00,2029-03-25 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Jersey,,JE,Jersey,2029,2029-10-28T01:00Z,2029-10-28 02:00,2029-10-28 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Jersey,,JE,Jersey,2030,2030-03-31T01:00Z,2030-03-31 01:00,2030-03-31 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Jersey,,JE,Jersey,2030,2030-10-27T01:00Z,2030-10-27 02:00,2030-10-27 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Kyiv,Europe/Kiev,UA,Ukraine,2026,2026-03-29T01:00Z,2026-03-29 03:00,2026-03-29 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Kyiv,Europe/Kiev,UA,Ukraine,2026,2026-10-25T01:00Z,2026-10-25 04:00,2026-10-25 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Kyiv,Europe/Kiev,UA,Ukraine,2027,2027-03-28T01:00Z,2027-03-28 03:00,2027-03-28 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Kyiv,Europe/Kiev,UA,Ukraine,2027,2027-10-31T01:00Z,2027-10-31 04:00,2027-10-31 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Kyiv,Europe/Kiev,UA,Ukraine,2028,2028-03-26T01:00Z,2028-03-26 03:00,2028-03-26 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Kyiv,Europe/Kiev,UA,Ukraine,2028,2028-10-29T01:00Z,2028-10-29 04:00,2028-10-29 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Kyiv,Europe/Kiev,UA,Ukraine,2029,2029-03-25T01:00Z,2029-03-25 03:00,2029-03-25 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Kyiv,Europe/Kiev,UA,Ukraine,2029,2029-10-28T01:00Z,2029-10-28 04:00,2029-10-28 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Kyiv,Europe/Kiev,UA,Ukraine,2030,2030-03-31T01:00Z,2030-03-31 03:00,2030-03-31 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Kyiv,Europe/Kiev,UA,Ukraine,2030,2030-10-27T01:00Z,2030-10-27 04:00,2030-10-27 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Lisbon,,PT,Portugal,2026,2026-03-29T01:00Z,2026-03-29 01:00,2026-03-29 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Lisbon,,PT,Portugal,2026,2026-10-25T01:00Z,2026-10-25 02:00,2026-10-25 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Lisbon,,PT,Portugal,2027,2027-03-28T01:00Z,2027-03-28 01:00,2027-03-28 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Lisbon,,PT,Portugal,2027,2027-10-31T01:00Z,2027-10-31 02:00,2027-10-31 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Lisbon,,PT,Portugal,2028,2028-03-26T01:00Z,2028-03-26 01:00,2028-03-26 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Lisbon,,PT,Portugal,2028,2028-10-29T01:00Z,2028-10-29 02:00,2028-10-29 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Lisbon,,PT,Portugal,2029,2029-03-25T01:00Z,2029-03-25 01:00,2029-03-25 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Lisbon,,PT,Portugal,2029,2029-10-28T01:00Z,2029-10-28 02:00,2029-10-28 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Lisbon,,PT,Portugal,2030,2030-03-31T01:00Z,2030-03-31 01:00,2030-03-31 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/Lisbon,,PT,Portugal,2030,2030-10-27T01:00Z,2030-10-27 02:00,2030-10-27 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Ljubljana,,SI,Slovenia,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Ljubljana,,SI,Slovenia,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Ljubljana,,SI,Slovenia,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Ljubljana,,SI,Slovenia,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Ljubljana,,SI,Slovenia,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Ljubljana,,SI,Slovenia,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Ljubljana,,SI,Slovenia,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Ljubljana,,SI,Slovenia,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Ljubljana,,SI,Slovenia,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Ljubljana,,SI,Slovenia,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/London,,GB,United Kingdom,2026,2026-03-29T01:00Z,2026-03-29 01:00,2026-03-29 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/London,,GB,United Kingdom,2026,2026-10-25T01:00Z,2026-10-25 02:00,2026-10-25 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/London,,GB,United Kingdom,2027,2027-03-28T01:00Z,2027-03-28 01:00,2027-03-28 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/London,,GB,United Kingdom,2027,2027-10-31T01:00Z,2027-10-31 02:00,2027-10-31 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/London,,GB,United Kingdom,2028,2028-03-26T01:00Z,2028-03-26 01:00,2028-03-26 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/London,,GB,United Kingdom,2028,2028-10-29T01:00Z,2028-10-29 02:00,2028-10-29 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/London,,GB,United Kingdom,2029,2029-03-25T01:00Z,2029-03-25 01:00,2029-03-25 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/London,,GB,United Kingdom,2029,2029-10-28T01:00Z,2029-10-28 02:00,2029-10-28 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/London,,GB,United Kingdom,2030,2030-03-31T01:00Z,2030-03-31 01:00,2030-03-31 02:00,+00:00,+01:00,forward,uk-ireland-eu
+Europe/London,,GB,United Kingdom,2030,2030-10-27T01:00Z,2030-10-27 02:00,2030-10-27 01:00,+01:00,+00:00,back,uk-ireland-eu
+Europe/Luxembourg,,LU,Luxembourg,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Luxembourg,,LU,Luxembourg,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Luxembourg,,LU,Luxembourg,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Luxembourg,,LU,Luxembourg,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Luxembourg,,LU,Luxembourg,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Luxembourg,,LU,Luxembourg,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Luxembourg,,LU,Luxembourg,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Luxembourg,,LU,Luxembourg,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Luxembourg,,LU,Luxembourg,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Luxembourg,,LU,Luxembourg,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Madrid,,ES,Spain,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Madrid,,ES,Spain,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Madrid,,ES,Spain,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Madrid,,ES,Spain,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Madrid,,ES,Spain,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Madrid,,ES,Spain,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Madrid,,ES,Spain,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Madrid,,ES,Spain,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Madrid,,ES,Spain,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Madrid,,ES,Spain,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Malta,,MT,Malta,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Malta,,MT,Malta,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Malta,,MT,Malta,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Malta,,MT,Malta,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Malta,,MT,Malta,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Malta,,MT,Malta,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Malta,,MT,Malta,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Malta,,MT,Malta,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Malta,,MT,Malta,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Malta,,MT,Malta,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Mariehamn,,AX,Åland Islands,2026,2026-03-29T01:00Z,2026-03-29 03:00,2026-03-29 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Mariehamn,,AX,Åland Islands,2026,2026-10-25T01:00Z,2026-10-25 04:00,2026-10-25 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Mariehamn,,AX,Åland Islands,2027,2027-03-28T01:00Z,2027-03-28 03:00,2027-03-28 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Mariehamn,,AX,Åland Islands,2027,2027-10-31T01:00Z,2027-10-31 04:00,2027-10-31 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Mariehamn,,AX,Åland Islands,2028,2028-03-26T01:00Z,2028-03-26 03:00,2028-03-26 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Mariehamn,,AX,Åland Islands,2028,2028-10-29T01:00Z,2028-10-29 04:00,2028-10-29 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Mariehamn,,AX,Åland Islands,2029,2029-03-25T01:00Z,2029-03-25 03:00,2029-03-25 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Mariehamn,,AX,Åland Islands,2029,2029-10-28T01:00Z,2029-10-28 04:00,2029-10-28 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Mariehamn,,AX,Åland Islands,2030,2030-03-31T01:00Z,2030-03-31 03:00,2030-03-31 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Mariehamn,,AX,Åland Islands,2030,2030-10-27T01:00Z,2030-10-27 04:00,2030-10-27 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Monaco,,MC,Monaco,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Monaco,,MC,Monaco,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Monaco,,MC,Monaco,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Monaco,,MC,Monaco,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Monaco,,MC,Monaco,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Monaco,,MC,Monaco,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Monaco,,MC,Monaco,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Monaco,,MC,Monaco,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Monaco,,MC,Monaco,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Monaco,,MC,Monaco,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Oslo,,NO,Norway,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Oslo,,NO,Norway,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Oslo,,NO,Norway,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Oslo,,NO,Norway,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Oslo,,NO,Norway,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Oslo,,NO,Norway,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Oslo,,NO,Norway,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Oslo,,NO,Norway,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Oslo,,NO,Norway,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Oslo,,NO,Norway,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Paris,,FR,France,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Paris,,FR,France,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Paris,,FR,France,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Paris,,FR,France,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Paris,,FR,France,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Paris,,FR,France,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Paris,,FR,France,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Paris,,FR,France,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Paris,,FR,France,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Paris,,FR,France,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Podgorica,,ME,Montenegro,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Podgorica,,ME,Montenegro,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Podgorica,,ME,Montenegro,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Podgorica,,ME,Montenegro,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Podgorica,,ME,Montenegro,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Podgorica,,ME,Montenegro,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Podgorica,,ME,Montenegro,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Podgorica,,ME,Montenegro,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Podgorica,,ME,Montenegro,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Podgorica,,ME,Montenegro,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Prague,,CZ,Czechia,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Prague,,CZ,Czechia,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Prague,,CZ,Czechia,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Prague,,CZ,Czechia,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Prague,,CZ,Czechia,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Prague,,CZ,Czechia,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Prague,,CZ,Czechia,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Prague,,CZ,Czechia,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Prague,,CZ,Czechia,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Prague,,CZ,Czechia,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Riga,,LV,Latvia,2026,2026-03-29T01:00Z,2026-03-29 03:00,2026-03-29 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Riga,,LV,Latvia,2026,2026-10-25T01:00Z,2026-10-25 04:00,2026-10-25 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Riga,,LV,Latvia,2027,2027-03-28T01:00Z,2027-03-28 03:00,2027-03-28 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Riga,,LV,Latvia,2027,2027-10-31T01:00Z,2027-10-31 04:00,2027-10-31 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Riga,,LV,Latvia,2028,2028-03-26T01:00Z,2028-03-26 03:00,2028-03-26 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Riga,,LV,Latvia,2028,2028-10-29T01:00Z,2028-10-29 04:00,2028-10-29 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Riga,,LV,Latvia,2029,2029-03-25T01:00Z,2029-03-25 03:00,2029-03-25 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Riga,,LV,Latvia,2029,2029-10-28T01:00Z,2029-10-28 04:00,2029-10-28 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Riga,,LV,Latvia,2030,2030-03-31T01:00Z,2030-03-31 03:00,2030-03-31 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Riga,,LV,Latvia,2030,2030-10-27T01:00Z,2030-10-27 04:00,2030-10-27 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Rome,,IT,Italy,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Rome,,IT,Italy,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Rome,,IT,Italy,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Rome,,IT,Italy,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Rome,,IT,Italy,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Rome,,IT,Italy,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Rome,,IT,Italy,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Rome,,IT,Italy,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Rome,,IT,Italy,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Rome,,IT,Italy,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/San_Marino,,SM,San Marino,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/San_Marino,,SM,San Marino,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/San_Marino,,SM,San Marino,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/San_Marino,,SM,San Marino,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/San_Marino,,SM,San Marino,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/San_Marino,,SM,San Marino,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/San_Marino,,SM,San Marino,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/San_Marino,,SM,San Marino,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/San_Marino,,SM,San Marino,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/San_Marino,,SM,San Marino,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Sarajevo,,BA,Bosnia & Herzegovina,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Sarajevo,,BA,Bosnia & Herzegovina,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Sarajevo,,BA,Bosnia & Herzegovina,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Sarajevo,,BA,Bosnia & Herzegovina,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Sarajevo,,BA,Bosnia & Herzegovina,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Sarajevo,,BA,Bosnia & Herzegovina,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Sarajevo,,BA,Bosnia & Herzegovina,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Sarajevo,,BA,Bosnia & Herzegovina,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Sarajevo,,BA,Bosnia & Herzegovina,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Sarajevo,,BA,Bosnia & Herzegovina,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Skopje,,MK,North Macedonia,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Skopje,,MK,North Macedonia,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Skopje,,MK,North Macedonia,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Skopje,,MK,North Macedonia,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Skopje,,MK,North Macedonia,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Skopje,,MK,North Macedonia,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Skopje,,MK,North Macedonia,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Skopje,,MK,North Macedonia,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Skopje,,MK,North Macedonia,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Skopje,,MK,North Macedonia,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Sofia,,BG,Bulgaria,2026,2026-03-29T01:00Z,2026-03-29 03:00,2026-03-29 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Sofia,,BG,Bulgaria,2026,2026-10-25T01:00Z,2026-10-25 04:00,2026-10-25 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Sofia,,BG,Bulgaria,2027,2027-03-28T01:00Z,2027-03-28 03:00,2027-03-28 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Sofia,,BG,Bulgaria,2027,2027-10-31T01:00Z,2027-10-31 04:00,2027-10-31 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Sofia,,BG,Bulgaria,2028,2028-03-26T01:00Z,2028-03-26 03:00,2028-03-26 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Sofia,,BG,Bulgaria,2028,2028-10-29T01:00Z,2028-10-29 04:00,2028-10-29 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Sofia,,BG,Bulgaria,2029,2029-03-25T01:00Z,2029-03-25 03:00,2029-03-25 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Sofia,,BG,Bulgaria,2029,2029-10-28T01:00Z,2029-10-28 04:00,2029-10-28 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Sofia,,BG,Bulgaria,2030,2030-03-31T01:00Z,2030-03-31 03:00,2030-03-31 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Sofia,,BG,Bulgaria,2030,2030-10-27T01:00Z,2030-10-27 04:00,2030-10-27 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Stockholm,,SE,Sweden,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Stockholm,,SE,Sweden,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Stockholm,,SE,Sweden,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Stockholm,,SE,Sweden,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Stockholm,,SE,Sweden,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Stockholm,,SE,Sweden,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Stockholm,,SE,Sweden,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Stockholm,,SE,Sweden,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Stockholm,,SE,Sweden,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Stockholm,,SE,Sweden,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Tallinn,,EE,Estonia,2026,2026-03-29T01:00Z,2026-03-29 03:00,2026-03-29 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Tallinn,,EE,Estonia,2026,2026-10-25T01:00Z,2026-10-25 04:00,2026-10-25 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Tallinn,,EE,Estonia,2027,2027-03-28T01:00Z,2027-03-28 03:00,2027-03-28 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Tallinn,,EE,Estonia,2027,2027-10-31T01:00Z,2027-10-31 04:00,2027-10-31 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Tallinn,,EE,Estonia,2028,2028-03-26T01:00Z,2028-03-26 03:00,2028-03-26 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Tallinn,,EE,Estonia,2028,2028-10-29T01:00Z,2028-10-29 04:00,2028-10-29 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Tallinn,,EE,Estonia,2029,2029-03-25T01:00Z,2029-03-25 03:00,2029-03-25 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Tallinn,,EE,Estonia,2029,2029-10-28T01:00Z,2029-10-28 04:00,2029-10-28 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Tallinn,,EE,Estonia,2030,2030-03-31T01:00Z,2030-03-31 03:00,2030-03-31 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Tallinn,,EE,Estonia,2030,2030-10-27T01:00Z,2030-10-27 04:00,2030-10-27 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Tirane,,AL,Albania,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Tirane,,AL,Albania,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Tirane,,AL,Albania,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Tirane,,AL,Albania,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Tirane,,AL,Albania,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Tirane,,AL,Albania,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Tirane,,AL,Albania,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Tirane,,AL,Albania,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Tirane,,AL,Albania,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Tirane,,AL,Albania,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vaduz,,LI,Liechtenstein,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vaduz,,LI,Liechtenstein,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vaduz,,LI,Liechtenstein,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vaduz,,LI,Liechtenstein,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vaduz,,LI,Liechtenstein,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vaduz,,LI,Liechtenstein,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vaduz,,LI,Liechtenstein,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vaduz,,LI,Liechtenstein,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vaduz,,LI,Liechtenstein,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vaduz,,LI,Liechtenstein,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vatican,,VA,Vatican City,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vatican,,VA,Vatican City,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vatican,,VA,Vatican City,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vatican,,VA,Vatican City,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vatican,,VA,Vatican City,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vatican,,VA,Vatican City,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vatican,,VA,Vatican City,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vatican,,VA,Vatican City,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vatican,,VA,Vatican City,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vatican,,VA,Vatican City,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vienna,,AT,Austria,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vienna,,AT,Austria,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vienna,,AT,Austria,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vienna,,AT,Austria,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vienna,,AT,Austria,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vienna,,AT,Austria,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vienna,,AT,Austria,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vienna,,AT,Austria,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vienna,,AT,Austria,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Vienna,,AT,Austria,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Vilnius,,LT,Lithuania,2026,2026-03-29T01:00Z,2026-03-29 03:00,2026-03-29 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Vilnius,,LT,Lithuania,2026,2026-10-25T01:00Z,2026-10-25 04:00,2026-10-25 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Vilnius,,LT,Lithuania,2027,2027-03-28T01:00Z,2027-03-28 03:00,2027-03-28 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Vilnius,,LT,Lithuania,2027,2027-10-31T01:00Z,2027-10-31 04:00,2027-10-31 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Vilnius,,LT,Lithuania,2028,2028-03-26T01:00Z,2028-03-26 03:00,2028-03-26 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Vilnius,,LT,Lithuania,2028,2028-10-29T01:00Z,2028-10-29 04:00,2028-10-29 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Vilnius,,LT,Lithuania,2029,2029-03-25T01:00Z,2029-03-25 03:00,2029-03-25 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Vilnius,,LT,Lithuania,2029,2029-10-28T01:00Z,2029-10-28 04:00,2029-10-28 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Vilnius,,LT,Lithuania,2030,2030-03-31T01:00Z,2030-03-31 03:00,2030-03-31 04:00,+02:00,+03:00,forward,uk-ireland-eu
+Europe/Vilnius,,LT,Lithuania,2030,2030-10-27T01:00Z,2030-10-27 04:00,2030-10-27 03:00,+03:00,+02:00,back,uk-ireland-eu
+Europe/Warsaw,,PL,Poland,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Warsaw,,PL,Poland,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Warsaw,,PL,Poland,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Warsaw,,PL,Poland,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Warsaw,,PL,Poland,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Warsaw,,PL,Poland,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Warsaw,,PL,Poland,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Warsaw,,PL,Poland,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Warsaw,,PL,Poland,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Warsaw,,PL,Poland,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Zagreb,,HR,Croatia,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Zagreb,,HR,Croatia,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Zagreb,,HR,Croatia,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Zagreb,,HR,Croatia,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Zagreb,,HR,Croatia,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Zagreb,,HR,Croatia,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Zagreb,,HR,Croatia,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Zagreb,,HR,Croatia,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Zagreb,,HR,Croatia,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Zagreb,,HR,Croatia,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Zurich,,CH,Switzerland,2026,2026-03-29T01:00Z,2026-03-29 02:00,2026-03-29 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Zurich,,CH,Switzerland,2026,2026-10-25T01:00Z,2026-10-25 03:00,2026-10-25 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Zurich,,CH,Switzerland,2027,2027-03-28T01:00Z,2027-03-28 02:00,2027-03-28 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Zurich,,CH,Switzerland,2027,2027-10-31T01:00Z,2027-10-31 03:00,2027-10-31 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Zurich,,CH,Switzerland,2028,2028-03-26T01:00Z,2028-03-26 02:00,2028-03-26 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Zurich,,CH,Switzerland,2028,2028-10-29T01:00Z,2028-10-29 03:00,2028-10-29 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Zurich,,CH,Switzerland,2029,2029-03-25T01:00Z,2029-03-25 02:00,2029-03-25 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Zurich,,CH,Switzerland,2029,2029-10-28T01:00Z,2029-10-28 03:00,2029-10-28 02:00,+02:00,+01:00,back,uk-ireland-eu
+Europe/Zurich,,CH,Switzerland,2030,2030-03-31T01:00Z,2030-03-31 02:00,2030-03-31 03:00,+01:00,+02:00,forward,uk-ireland-eu
+Europe/Zurich,,CH,Switzerland,2030,2030-10-27T01:00Z,2030-10-27 03:00,2030-10-27 02:00,+02:00,+01:00,back,uk-ireland-eu
+Pacific/Auckland,,NZ,New Zealand,2026,2026-04-04T14:00Z,2026-04-05 03:00,2026-04-05 02:00,+13:00,+12:00,back,new-zealand
+Pacific/Auckland,,NZ,New Zealand,2026,2026-09-26T14:00Z,2026-09-27 02:00,2026-09-27 03:00,+12:00,+13:00,forward,new-zealand
+Pacific/Auckland,,NZ,New Zealand,2027,2027-04-03T14:00Z,2027-04-04 03:00,2027-04-04 02:00,+13:00,+12:00,back,new-zealand
+Pacific/Auckland,,NZ,New Zealand,2027,2027-09-25T14:00Z,2027-09-26 02:00,2027-09-26 03:00,+12:00,+13:00,forward,new-zealand
+Pacific/Auckland,,NZ,New Zealand,2028,2028-04-01T14:00Z,2028-04-02 03:00,2028-04-02 02:00,+13:00,+12:00,back,new-zealand
+Pacific/Auckland,,NZ,New Zealand,2028,2028-09-23T14:00Z,2028-09-24 02:00,2028-09-24 03:00,+12:00,+13:00,forward,new-zealand
+Pacific/Auckland,,NZ,New Zealand,2029,2029-03-31T14:00Z,2029-04-01 03:00,2029-04-01 02:00,+13:00,+12:00,back,new-zealand
+Pacific/Auckland,,NZ,New Zealand,2029,2029-09-29T14:00Z,2029-09-30 02:00,2029-09-30 03:00,+12:00,+13:00,forward,new-zealand
+Pacific/Auckland,,NZ,New Zealand,2030,2030-04-06T14:00Z,2030-04-07 03:00,2030-04-07 02:00,+13:00,+12:00,back,new-zealand
+Pacific/Auckland,,NZ,New Zealand,2030,2030-09-28T14:00Z,2030-09-29 02:00,2030-09-29 03:00,+12:00,+13:00,forward,new-zealand
+Pacific/Chatham,,NZ,New Zealand,2026,2026-04-04T14:00Z,2026-04-05 03:45,2026-04-05 02:45,+13:45,+12:45,back,new-zealand
+Pacific/Chatham,,NZ,New Zealand,2026,2026-09-26T14:00Z,2026-09-27 02:45,2026-09-27 03:45,+12:45,+13:45,forward,new-zealand
+Pacific/Chatham,,NZ,New Zealand,2027,2027-04-03T14:00Z,2027-04-04 03:45,2027-04-04 02:45,+13:45,+12:45,back,new-zealand
+Pacific/Chatham,,NZ,New Zealand,2027,2027-09-25T14:00Z,2027-09-26 02:45,2027-09-26 03:45,+12:45,+13:45,forward,new-zealand
+Pacific/Chatham,,NZ,New Zealand,2028,2028-04-01T14:00Z,2028-04-02 03:45,2028-04-02 02:45,+13:45,+12:45,back,new-zealand
+Pacific/Chatham,,NZ,New Zealand,2028,2028-09-23T14:00Z,2028-09-24 02:45,2028-09-24 03:45,+12:45,+13:45,forward,new-zealand
+Pacific/Chatham,,NZ,New Zealand,2029,2029-03-31T14:00Z,2029-04-01 03:45,2029-04-01 02:45,+13:45,+12:45,back,new-zealand
+Pacific/Chatham,,NZ,New Zealand,2029,2029-09-29T14:00Z,2029-09-30 02:45,2029-09-30 03:45,+12:45,+13:45,forward,new-zealand
+Pacific/Chatham,,NZ,New Zealand,2030,2030-04-06T14:00Z,2030-04-07 03:45,2030-04-07 02:45,+13:45,+12:45,back,new-zealand
+Pacific/Chatham,,NZ,New Zealand,2030,2030-09-28T14:00Z,2030-09-29 02:45,2030-09-29 03:45,+12:45,+13:45,forward,new-zealand
+Pacific/Easter,,CL,Chile,2026,2026-04-05T03:00Z,2026-04-04 22:00,2026-04-04 21:00,-05:00,-06:00,back,easter-island
+Pacific/Easter,,CL,Chile,2026,2026-09-06T04:00Z,2026-09-05 22:00,2026-09-05 23:00,-06:00,-05:00,forward,easter-island
+Pacific/Easter,,CL,Chile,2027,2027-04-04T03:00Z,2027-04-03 22:00,2027-04-03 21:00,-05:00,-06:00,back,easter-island
+Pacific/Easter,,CL,Chile,2027,2027-09-05T04:00Z,2027-09-04 22:00,2027-09-04 23:00,-06:00,-05:00,forward,easter-island
+Pacific/Easter,,CL,Chile,2028,2028-04-02T03:00Z,2028-04-01 22:00,2028-04-01 21:00,-05:00,-06:00,back,easter-island
+Pacific/Easter,,CL,Chile,2028,2028-09-03T04:00Z,2028-09-02 22:00,2028-09-02 23:00,-06:00,-05:00,forward,easter-island
+Pacific/Easter,,CL,Chile,2029,2029-04-08T03:00Z,2029-04-07 22:00,2029-04-07 21:00,-05:00,-06:00,back,easter-island
+Pacific/Easter,,CL,Chile,2029,2029-09-02T04:00Z,2029-09-01 22:00,2029-09-01 23:00,-06:00,-05:00,forward,easter-island
+Pacific/Easter,,CL,Chile,2030,2030-04-07T03:00Z,2030-04-06 22:00,2030-04-06 21:00,-05:00,-06:00,back,easter-island
+Pacific/Easter,,CL,Chile,2030,2030-09-08T04:00Z,2030-09-07 22:00,2030-09-07 23:00,-06:00,-05:00,forward,easter-island
+Pacific/Norfolk,,NF,Norfolk Island,2026,2026-04-04T15:00Z,2026-04-05 03:00,2026-04-05 02:00,+12:00,+11:00,back,norfolk-island
+Pacific/Norfolk,,NF,Norfolk Island,2026,2026-10-03T15:00Z,2026-10-04 02:00,2026-10-04 03:00,+11:00,+12:00,forward,norfolk-island
+Pacific/Norfolk,,NF,Norfolk Island,2027,2027-04-03T15:00Z,2027-04-04 03:00,2027-04-04 02:00,+12:00,+11:00,back,norfolk-island
+Pacific/Norfolk,,NF,Norfolk Island,2027,2027-10-02T15:00Z,2027-10-03 02:00,2027-10-03 03:00,+11:00,+12:00,forward,norfolk-island
+Pacific/Norfolk,,NF,Norfolk Island,2028,2028-04-01T15:00Z,2028-04-02 03:00,2028-04-02 02:00,+12:00,+11:00,back,norfolk-island
+Pacific/Norfolk,,NF,Norfolk Island,2028,2028-09-30T15:00Z,2028-10-01 02:00,2028-10-01 03:00,+11:00,+12:00,forward,norfolk-island
+Pacific/Norfolk,,NF,Norfolk Island,2029,2029-03-31T15:00Z,2029-04-01 03:00,2029-04-01 02:00,+12:00,+11:00,back,norfolk-island
+Pacific/Norfolk,,NF,Norfolk Island,2029,2029-10-06T15:00Z,2029-10-07 02:00,2029-10-07 03:00,+11:00,+12:00,forward,norfolk-island
+Pacific/Norfolk,,NF,Norfolk Island,2030,2030-04-06T15:00Z,2030-04-07 03:00,2030-04-07 02:00,+12:00,+11:00,back,norfolk-island
+Pacific/Norfolk,,NF,Norfolk Island,2030,2030-10-05T15:00Z,2030-10-06 02:00,2030-10-06 03:00,+11:00,+12:00,forward,norfolk-island
