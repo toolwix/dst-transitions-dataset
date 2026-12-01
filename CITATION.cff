@@ -8,7 +8,7 @@ authors:
 license: CC-BY-4.0
 url: "https://toolwix.com/time-zone-converter/"
 repository-code: "https://github.com/toolwix/dst-transitions-dataset"
-abstract: "![DOI](https://doi.org/10.5281/zenodo.24710405)"
+abstract: "Every clock change (daylight saving time starting or ending) from 2026 to 2030 in every time zone that has one: 1,302 changes in 130 IANA time zones across 70 countries and territories. Each row gives the exact UTC instant, the local time just before and just after, the UTC offset before and after, and whether the clocks go forward or back. A second file groups the zones that change on the same dates, such as the US and Canada, or the UK, Ireland and the EU."
 keywords:
   - "daylight-saving-time"
   - "dst"
